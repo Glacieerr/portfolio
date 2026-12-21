@@ -1,323 +1,394 @@
 <!doctype html>
-<html lang="zh-CN" data-site-lang="zh">
+<html lang="zh-Hans" data-site-lang="zh-Hans"
+  data-title-zh-hans="隐私政策｜声藏阁 SilNest"
+  data-title-zh-hant="隱私權政策｜聲藏閣 SilNest"
+  data-title-en="Privacy Policy · SilNest">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#07101d">
-  <meta name="description" content="声藏 · SilNest 隐私政策：音乐导入、本地处理、设备端转写、数据保存与用户支持说明。">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0c12">
+  <meta name="description" content="声藏阁（SilNest）隐私政策：不要求账户，不上传你导入的音乐、歌词、封面或识别结果，不使用广告、分析 SDK 或跨应用追踪。">
   <link rel="canonical" href="https://yecanyuan.com/apps/silnest/privacy/">
+  <link rel="icon" type="image/png" sizes="64x64" href="../assets/icon-64.png">
+  <link rel="apple-touch-icon" href="../assets/icon-180.png">
   <link rel="stylesheet" href="../app-pages.css">
-  <title>隐私政策｜声藏 · SilNest</title>
+  <script src="../app-pages.js"></script>
+  <title>隐私政策｜声藏阁 SilNest</title>
 </head>
 <body>
-  <a class="skip-link" href="#main-content">
-  <span class="lang-zh">跳到主要内容</span>
-  <span class="lang-en">Skip to main content</span>
-</a>
+  <a class="skip-link" href="#main-content"><span lang="zh-Hans">跳到主要内容</span><span lang="zh-Hant">跳到主要內容</span><span lang="en">Skip to main content</span></a>
 
-<header class="site-header">
-  <div class="site-shell header-inner">
-    <a class="brand" href="../" aria-label="声藏 · SilNest">
-      <span class="brand-mark" aria-hidden="true">
-        <img src="../assets/app-icon.png" alt="">
-      </span>
-      <span class="brand-name">
-        <strong>声藏 · SilNest</strong>
-        <span>
-          <span class="lang-zh">本地音乐，私密聆听</span>
-          <span class="lang-en">Local music, private listening</span>
+  <header class="site-header">
+    <div class="site-shell header-inner">
+      <a class="brand" href="../">
+        <span class="brand-mark"><img src="../assets/icon-128.png" alt="" width="40" height="40"></span>
+        <span class="brand-name">
+          <strong><span lang="zh-Hans">声藏阁</span><span lang="zh-Hant">聲藏閣</span><span lang="en">SilNest</span></strong>
+          <small><span lang="zh-Hans">SilNest · 本地音乐播放器</span><span lang="zh-Hant">SilNest · 本機音樂播放器</span><span lang="en">Offline music player</span></small>
         </span>
-      </span>
-    </a>
-
-    <a href="https://yecanyuan.com/">
-      <span class="lang-zh">作品集</span>
-      <span class="lang-en">Portfolio</span>
-    </a>
-
-    <div class="header-actions">
-      <nav class="main-nav" aria-label="Primary navigation">
-        <a href="../" >
-          <span class="lang-zh">应用</span>
-          <span class="lang-en">App</span>
-        </a>
-        <a href="./" aria-current="page">
-          <span class="lang-zh">隐私政策</span>
-          <span class="lang-en">Privacy</span>
-        </a>
-        <a href="../support/" >
-          <span class="lang-zh">技术支持</span>
-          <span class="lang-en">Support</span>
-        </a>
-      </nav>
-
-      <div class="language-switcher" aria-label="Language">
-        <button type="button" data-language="zh" aria-pressed="true">中</button>
-        <button type="button" data-language="en" aria-pressed="false">EN</button>
+      </a>
+      <div class="header-actions">
+        <nav class="main-nav" id="main-nav" aria-label="SilNest">
+          <a href="../"><span lang="zh-Hans">应用</span><span lang="zh-Hant">應用</span><span lang="en">App</span></a>
+          <a href="./" aria-current="page"><span lang="zh-Hans">隐私政策</span><span lang="zh-Hant">隱私權政策</span><span lang="en">Privacy</span></a>
+          <a href="../support/"><span lang="zh-Hans">技术支持</span><span lang="zh-Hant">技術支援</span><span lang="en">Support</span></a>
+          <a class="ext" href="https://yecanyuan.com/"><span lang="zh-Hans">作品集</span><span lang="zh-Hant">作品集</span><span lang="en">Portfolio</span></a>
+        </nav>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-language="zh-Hans" aria-pressed="true" aria-label="简体中文">简</button>
+          <button type="button" data-language="zh-Hant" aria-pressed="false" aria-label="繁體中文">繁</button>
+          <button type="button" data-language="en" aria-pressed="false" aria-label="English">EN</button>
+        </div>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-controls="main-nav" aria-expanded="false" aria-label="Menu"><span></span><span></span><span></span></button>
       </div>
-
-      <button
-        class="mobile-nav-toggle"
-        type="button"
-        data-nav-toggle
-        aria-label="Toggle navigation"
-        aria-expanded="false"
-      >
-        <span></span><span></span><span></span>
-      </button>
     </div>
-  </div>
-</header>
+  </header>
+
   <main id="main-content">
     <section class="site-shell page-hero">
-      <div class="eyebrow">
-        <span class="lang-zh">隐私政策</span>
-        <span class="lang-en">Privacy Policy</span>
-      </div>
-      <h1>
-        <span class="lang-zh">清楚说明，<span class="gradient-text">不隐藏数据行为。</span></span>
-        <span class="lang-en">Clear explanations. <span class="gradient-text">No hidden data practices.</span></span>
-      </h1>
-      <p class="page-lead lang-zh block">本政策说明声藏 · SilNest 如何处理用户主动导入的音乐、本地资料与技术支持通信。</p>
-      <p class="page-lead lang-en block">This policy explains how SilNest handles user-imported music, local app data, and support communications.</p>
-      <div class="page-meta">
-        <span class="meta-chip"><span class="lang-zh">生效日期：2026年8月6日</span><span class="lang-en">Effective: August 6, 2026</span></span>
-        <span class="meta-chip"><span class="lang-zh">开发者：Canyuan Ye</span><span class="lang-en">Developer: Canyuan Ye</span></span>
-        <span class="meta-chip">iOS 17.0+</span>
+      <div class="eyebrow"><span lang="zh-Hans">隐私政策</span><span lang="zh-Hant">隱私權政策</span><span lang="en">Privacy Policy</span></div>
+      <h1><span lang="zh-Hans">清楚说明，不隐藏数据行为。</span><span lang="zh-Hant">清楚說明，不隱藏資料行為。</span><span lang="en">Clear explanations. No hidden data practices.</span></h1>
+      <p class="page-lead" lang="zh-Hans">本政策说明声藏阁如何处理你导入的音乐、设备上的资料、联网和技术支持通信。</p>
+      <p class="page-lead" lang="zh-Hant">本政策說明聲藏閣如何處理你匯入的音樂、裝置上的資料、連網和技術支援通訊。</p>
+      <p class="page-lead" lang="en">This policy explains how SilNest handles the music you add, data on your device, network access and support communications.</p>
+      <div class="chips">
+        <span class="chip amber"><span lang="zh-Hans">生效日期：2026 年 12 月 16 日</span><span lang="zh-Hant">生效日期：2026 年 12 月 16 日</span><span lang="en">Effective: December 16, 2026</span></span>
+        <span class="chip"><span lang="zh-Hans">开发者：Canyuan Ye</span><span lang="zh-Hant">開發者：Canyuan Ye</span><span lang="en">Developer: Canyuan Ye</span></span>
+        <span class="chip teal">iOS 15.0+</span>
       </div>
     </section>
 
-    <section class="site-shell document-layout">
-      <aside class="document-nav" aria-label="Policy sections">
-        <strong><span class="lang-zh">政策目录</span><span class="lang-en">Contents</span></strong>
-        <a href="#overview"><span class="lang-zh">1. 概览</span><span class="lang-en">1. Overview</span></a>
-        <a href="#imported-content"><span class="lang-zh">2. 导入内容</span><span class="lang-en">2. Imported Content</span></a>
-        <a href="#transcription"><span class="lang-zh">3. 本地转写</span><span class="lang-en">3. Local Transcription</span></a>
-        <a href="#collection"><span class="lang-zh">4. 数据收集</span><span class="lang-en">4. Data Collection</span></a>
-        <a href="#permissions"><span class="lang-zh">5. 权限与系统功能</span><span class="lang-en">5. Permissions</span></a>
-        <a href="#retention"><span class="lang-zh">6. 保存与删除</span><span class="lang-en">6. Retention & Deletion</span></a>
-        <a href="#support"><span class="lang-zh">7. 支持通信</span><span class="lang-en">7. Support Communications</span></a>
-        <a href="#children"><span class="lang-zh">8. 儿童隐私</span><span class="lang-en">8. Children's Privacy</span></a>
-        <a href="#security"><span class="lang-zh">9. 安全</span><span class="lang-en">9. Security</span></a>
-        <a href="#changes"><span class="lang-zh">10. 政策更新</span><span class="lang-en">10. Changes</span></a>
-        <a href="#contact"><span class="lang-zh">11. 联系方式</span><span class="lang-en">11. Contact</span></a>
-      </aside>
+    <div class="site-shell document-layout">
+      <nav class="document-nav" aria-label="Contents">
+        <strong><span lang="zh-Hans">政策目录</span><span lang="zh-Hant">政策目錄</span><span lang="en">Contents</span></strong>
+        <a href="#scope"><span lang="zh-Hans">1. 概览</span><span lang="zh-Hant">1. 概覽</span><span lang="en">1. Overview</span></a>
+        <a href="#imported"><span lang="zh-Hans">2. 导入内容</span><span lang="zh-Hant">2. 匯入內容</span><span lang="en">2. Content you add</span></a>
+        <a href="#transcription"><span lang="zh-Hans">3. 本机识别歌词</span><span lang="zh-Hant">3. 本機辨識歌詞</span><span lang="en">3. On-device lyrics</span></a>
+        <a href="#translation"><span lang="zh-Hans">4. 翻译和罗马音</span><span lang="zh-Hant">4. 翻譯和羅馬拼音</span><span lang="en">4. Translation</span></a>
+        <a href="#models"><span lang="zh-Hans">5. 模型下载</span><span lang="zh-Hant">5. 模型下載</span><span lang="en">5. Model downloads</span></a>
+        <a href="#remote-config"><span lang="zh-Hans">6. 配置文件和服务器日志</span><span lang="zh-Hant">6. 設定檔和伺服器記錄</span><span lang="en">6. Configuration &amp; logs</span></a>
+        <a href="#history"><span lang="zh-Hans">7. 播放记录</span><span lang="zh-Hant">7. 播放記錄</span><span lang="en">7. Listening history</span></a>
+        <a href="#collection"><span lang="zh-Hans">8. 数据收集</span><span lang="zh-Hant">8. 資料收集</span><span lang="en">8. Data collection</span></a>
+        <a href="#permissions"><span lang="zh-Hans">9. 权限与系统功能</span><span lang="zh-Hant">9. 權限與系統功能</span><span lang="en">9. Permissions</span></a>
+        <a href="#retention"><span lang="zh-Hans">10. 保存与删除</span><span lang="zh-Hant">10. 保存與刪除</span><span lang="en">10. Storage &amp; deletion</span></a>
+        <a href="#support-email"><span lang="zh-Hans">11. 支持通信</span><span lang="zh-Hant">11. 支援通訊</span><span lang="en">11. Support email</span></a>
+        <a href="#children"><span lang="zh-Hans">12. 儿童隐私</span><span lang="zh-Hant">12. 兒童隱私</span><span lang="en">12. Children</span></a>
+        <a href="#security"><span lang="zh-Hans">13. 安全</span><span lang="zh-Hant">13. 安全</span><span lang="en">13. Security</span></a>
+        <a href="#changes"><span lang="zh-Hans">14. 政策更新</span><span lang="zh-Hant">14. 政策更新</span><span lang="en">14. Changes</span></a>
+        <a href="#contact"><span lang="zh-Hans">15. 联系方式</span><span lang="zh-Hant">15. 聯絡方式</span><span lang="en">15. Contact</span></a>
+        <a href="#revisions"><span lang="zh-Hans">更新记录</span><span lang="zh-Hant">更新記錄</span><span lang="en">Revision history</span></a>
+      </nav>
 
-      <article class="document-content">
+      <div class="document-content">
         <div class="policy-summary">
-          <strong><span class="lang-zh">核心结论</span><span class="lang-en">Key Summary</span></strong>
-          <p class="lang-zh block">声藏不要求账户，不使用开发者服务器，不上传用户导入的音乐或本地转写内容，不使用广告、分析 SDK、广告标识符或跨应用追踪。音乐及相关信息在用户设备上处理。</p>
-          <p class="lang-en block">SilNest requires no account, uses no developer-operated server, does not upload imported music or local transcription content, and does not use ads, analytics SDKs, advertising identifiers, or cross-app tracking. Music and related information are processed on the user's device.</p>
+          <strong><span lang="zh-Hans">核心结论</span><span lang="zh-Hant">重點摘要</span><span lang="en">Key points</span></strong>
+          <p lang="zh-Hans">声藏阁不要求账户，不上传你导入的音乐、歌词、封面或识别结果，不使用广告、分析 SDK、广告标识符或跨应用追踪。音乐和相关信息都在你的设备上处理。联网只用于三件事：第一次使用 AI 功能时下载在本机运行的模型；中国大陆 App Store 版本读取一份公开的配置文件；你主动使用的系统功能（例如系统翻译下载语言包）。</p>
+          <p lang="zh-Hant">聲藏閣不要求帳號，不上傳你匯入的音樂、歌詞、封面或辨識結果，不使用廣告、分析 SDK、廣告識別碼或跨 App 追蹤。音樂和相關資訊都在你的裝置上處理。連網只用於三件事：第一次使用 AI 功能時下載在本機執行的模型；中國大陸 App Store 版本讀取一份公開的設定檔；你主動使用的系統功能（例如系統翻譯下載語言）。</p>
+          <p lang="en">SilNest does not require an account, does not upload the music, lyrics, covers or recognition results you add, and does not use ads, analytics SDKs, advertising identifiers or cross-app tracking. Your music and related information are processed on your device. The app goes online for only three things: downloading on-device models the first time you use an AI feature; on the China mainland App Store version, reading a public configuration file; and system features you choose to use (for example, downloading a language for Apple’s translation).</p>
         </div>
 
-        <section class="policy-section" id="overview">
-          <h2><span class="lang-zh">1. 适用范围与概览</span><span class="lang-en">1. Scope and Overview</span></h2>
-          <div class="lang-zh block">
-            <p>本隐私政策适用于由 Canyuan Ye 开发的 iOS 应用“声藏 · SilNest”（以下简称“本应用”）。本应用是一款面向用户自有本地音乐文件的播放器与资料库工具。</p>
-            <p>本应用不提供账户系统，不运营用于保存用户音乐或个人资料的服务器，也不要求用户向开发者提交个人信息才能使用核心功能。</p>
+        <section class="card policy-section" id="scope">
+          <h2><span lang="zh-Hans">1. 适用范围与概览</span><span lang="zh-Hant">1. 適用範圍與概覽</span><span lang="en">1. Scope and Overview</span></h2>
+          <div lang="zh-Hans">
+            <p>本隐私政策适用于由 Canyuan Ye 开发的 iOS 应用“声藏阁”（英文名 SilNest，原名“声藏 · SilNest”，以下简称“本应用”）。本应用是一款面向你自己的本地音乐文件的播放器与资料库工具。</p>
+            <p>本应用不提供账户系统，不运营用于保存你的音乐或个人资料的服务器，也不要求你向开发者提交个人信息才能使用核心功能。</p>
           </div>
-          <div class="lang-en block">
-            <p>This Privacy Policy applies to the iOS app “声藏 · SilNest” (“the App”), developed by Canyuan Ye. The App is a player and library tool for music files owned or controlled by the user.</p>
-            <p>The App does not provide an account system, operate servers for storing user music or profiles, or require personal information to use its core features.</p>
+          <div lang="zh-Hant">
+            <p>本隱私權政策適用於由 Canyuan Ye 開發的 iOS App「聲藏閣」（英文名 SilNest，原名「聲藏 · SilNest」，以下簡稱「本 App」）。本 App 是一款針對你自己的本機音樂檔案的播放器與資料庫工具。</p>
+            <p>本 App 不提供帳號系統，不營運用來保存你的音樂或個人資料的伺服器，也不要求你向開發者提供個人資料才能使用核心功能。</p>
+          </div>
+          <div lang="en">
+            <p>This Privacy Policy applies to the iOS app “SilNest” (Chinese name <span lang="zh-CN">声藏阁</span>, formerly “<span lang="zh-CN">声藏</span> · SilNest”, the “App”), developed by Canyuan Ye. The App is a player and library tool for music files you own or control.</p>
+            <p>The App has no account system, operates no server for storing your music or profile, and does not require you to give the developer personal information to use its core features.</p>
           </div>
         </section>
 
-        <section class="policy-section" id="imported-content">
-          <h2><span class="lang-zh">2. 用户导入的音乐与相关内容</span><span class="lang-en">2. User-Imported Music and Related Content</span></h2>
-          <div class="lang-zh block">
-            <p>用户通过 iOS 提供的系统文件选择界面主动选择并导入音频文件。本应用仅访问用户明确选择的文件，而不会任意浏览设备上的全部文件。</p>
-            <p>为建立本地音乐资料库，本应用可能在设备上读取或处理：</p>
+        <section class="card policy-section" id="imported">
+          <h2><span lang="zh-Hans">2. 你导入的音乐与相关内容</span><span lang="zh-Hant">2. 你匯入的音樂與相關內容</span><span lang="en">2. Music and Related Content You Add</span></h2>
+          <div lang="zh-Hans">
+            <p>你可以通过 iOS 的系统文件选择界面、“文件”App，或在其他 App（例如聊天软件、浏览器、隔空投送）里选择“用声藏阁打开”，把音频文件导入本应用。本应用只访问你明确选择或发送给它的文件，不会浏览设备上的全部文件。你也可以在系统照片选择器里选一张照片做封面，本应用只拿到你选中的那一张，不能浏览你的相册。</p>
+            <p>为了建立本地音乐资料库，本应用可能在设备上读取或处理：</p>
             <ul>
               <li>音频文件本身；</li>
-              <li>文件名、文件大小和文件修改时间等必要的文件属性；</li>
-              <li>歌曲名称、歌手、专辑等嵌入式元数据；</li>
+              <li>文件名、文件大小和修改时间等必要的文件属性；</li>
+              <li>歌曲名称、歌手、专辑等嵌入的元数据；</li>
               <li>专辑封面；</li>
-              <li>嵌入式或与本地文件关联的歌词。</li>
+              <li>嵌入的歌词，或和歌曲放在一起的歌词文件（例如 .lrc）。</li>
             </ul>
-            <p>用户导入的文件可能被复制到本应用的私有存储空间，以便建立本地资料库、保持文件可用性并提供播放功能。上述内容不会上传至开发者服务器或第三方音乐服务。</p>
+            <p>导入的歌曲会复制到本应用自己的存储空间（“文件”App 里的“声藏阁”文件夹），用来建立资料库和播放。这些内容不会上传到开发者的服务器或第三方音乐服务。</p>
           </div>
-          <div class="lang-en block">
-            <p>Users select and import audio files through the system file picker provided by iOS. The App accesses only files explicitly selected by the user and does not freely browse all files on the device.</p>
-            <p>To build the local music library, the App may read or process on the device:</p>
+          <div lang="zh-Hant">
+            <p>你可以透過 iOS 的系統檔案挑選介面、「檔案」App，或在其他 App（例如聊天軟體、瀏覽器、AirDrop）裡選擇「用聲藏閣開啟」，把音訊檔案匯入本 App。本 App 只存取你明確選擇或傳送給它的檔案，不會瀏覽裝置上的全部檔案。你也可以在系統照片挑選器裡選一張照片當封面，本 App 只會拿到你選中的那一張，無法瀏覽你的相簿。</p>
+            <p>為了建立本機音樂資料庫，本 App 可能在裝置上讀取或處理：</p>
+            <ul>
+              <li>音訊檔案本身；</li>
+              <li>檔名、檔案大小和修改時間等必要的檔案屬性；</li>
+              <li>歌曲名稱、歌手、專輯等內嵌的中繼資料；</li>
+              <li>專輯封面；</li>
+              <li>內嵌的歌詞，或和歌曲放在一起的歌詞檔（例如 .lrc）。</li>
+            </ul>
+            <p>匯入的歌曲會複製到本 App 自己的儲存空間（「檔案」App 裡的「聲藏閣」資料夾），用來建立資料庫和播放。這些內容不會上傳到開發者的伺服器或第三方音樂服務。</p>
+          </div>
+          <div lang="en">
+            <p>You can add audio files through the iOS file picker, the Files app, or by choosing “Open with SilNest” in another app (for example a chat app, a browser or AirDrop). The App only accesses files you explicitly choose or send to it and does not browse all files on your device. You can also choose a photo in the system photo picker to use as a cover; the App only receives the photo you select and cannot browse your photo library.</p>
+            <p>To build your local music library, the App may read or process on your device:</p>
             <ul>
               <li>the audio file itself;</li>
-              <li>necessary file properties such as file name, size, and modification time;</li>
-              <li>embedded metadata such as song title, artist, and album;</li>
+              <li>necessary file properties such as file name, size and modification time;</li>
+              <li>embedded metadata such as song title, artist and album;</li>
               <li>album artwork; and</li>
-              <li>embedded lyrics or lyrics associated with local files.</li>
+              <li>embedded lyrics, or lyric files kept next to the song (for example .lrc).</li>
             </ul>
-            <p>Imported files may be copied into the App's private storage to maintain the local library, preserve file availability, and support playback. This content is not uploaded to developer-operated servers or third-party music services.</p>
+            <p>Added songs are copied into the App’s own storage (the SilNest folder in the Files app) to build the library and play them. This content is not uploaded to developer servers or third-party music services.</p>
           </div>
         </section>
 
-        <section class="policy-section" id="transcription">
-          <h2><span class="lang-zh">3. 设备端音频转写</span><span class="lang-en">3. On-device Audio Transcription</span></h2>
-          <div class="lang-zh block">
-            <p>本应用可以使用 SwiftWhisper 与 whisper.cpp 对用户已导入的音频进行转写。转写处理在用户设备本地完成，不会将音频发送至外部 AI API 或远程转写服务。</p>
-            <p>转写结果保存在本应用的本地存储中，并由用户在本应用内使用或删除。转写准确度可能受音频质量、语言、背景声音和设备性能影响。</p>
+        <section class="card policy-section" id="transcription">
+          <h2><span lang="zh-Hans">3. 设备端识别歌词（AI 歌词）</span><span lang="zh-Hant">3. 裝置端辨識歌詞（AI 歌詞）</span><span lang="en">3. On-Device Lyrics Recognition (AI Lyrics)</span></h2>
+          <div lang="zh-Hans">
+            <p>本应用使用开源语音识别 whisper.cpp，在你的设备上识别歌曲里的歌声，转写成带时间的歌词；已有歌词时，也可以只用识别结果对齐时间，歌词文字保持不变。识别全程在设备上完成，不会把音频发送到任何外部 AI 服务或远程转写服务。</p>
+            <p>转写结果和“识别自测”的结果只保存在本应用的本机存储中，可以在本应用里删除。识别准确度可能受音频质量、语言、伴奏和设备性能影响。</p>
           </div>
-          <div class="lang-en block">
-            <p>The App may use SwiftWhisper and whisper.cpp to transcribe audio already imported by the user. Transcription runs locally on the user's device. Audio is not sent to an external AI API or remote transcription service.</p>
-            <p>Transcription results are stored locally by the App and can be used or deleted within the App. Accuracy may vary based on audio quality, language, background sound, and device performance.</p>
+          <div lang="zh-Hant">
+            <p>本 App 使用開源語音辨識 whisper.cpp，在你的裝置上辨識歌曲裡的歌聲，轉寫成有時間的歌詞；已有歌詞時，也可以只用辨識結果對齊時間，歌詞文字維持不變。辨識全程在裝置上完成，不會把音訊傳送到任何外部 AI 服務或遠端轉寫服務。</p>
+            <p>轉寫結果和「辨識自測」的結果只保存在本 App 的本機儲存空間，可以在本 App 裡刪除。辨識準確度可能受音訊品質、語言、伴奏和裝置效能影響。</p>
+          </div>
+          <div lang="en">
+            <p>The App uses the open-source speech recognizer whisper.cpp to recognize the vocals in your songs on your device and turn them into timed lyrics. If a song already has lyrics, you can use the recognition only to align their timing; the lyric text stays as it is. Recognition runs entirely on your device; audio is never sent to an external AI service or remote transcription service.</p>
+            <p>Transcription results and Recognition Self-Test results are stored only in the App’s local storage and can be deleted in the App. Accuracy may vary with audio quality, language, accompaniment and device performance.</p>
           </div>
         </section>
 
-        <section class="policy-section" id="collection">
-          <h2><span class="lang-zh">4. 数据收集、服务器、分析和追踪</span><span class="lang-en">4. Data Collection, Servers, Analytics, and Tracking</span></h2>
-          <div class="lang-zh block">
+        <section class="card policy-section" id="translation">
+          <h2><span lang="zh-Hans">4. 歌词翻译和罗马音</span><span lang="zh-Hant">4. 歌詞翻譯和羅馬拼音</span><span lang="en">4. Lyric Translation and Romanization</span></h2>
+          <div lang="zh-Hans">
+            <p>歌词翻译使用 Apple 系统自带的翻译功能（iOS 18 起），在设备上完成，歌词不会发送给开发者。第一次使用某种语言时，iOS 会请你下载语言包；语言包由 Apple 提供，适用 Apple 的隐私政策。翻译结果保存在本应用的本机存储中。罗马音和拼音在本机计算，不需要联网。</p>
+          </div>
+          <div lang="zh-Hant">
+            <p>歌詞翻譯使用 Apple 系統內建的翻譯功能（iOS 18 起），在裝置上完成，歌詞不會傳送給開發者。第一次使用某種語言時，iOS 會請你下載該語言；語言由 Apple 提供，適用 Apple 的隱私權政策。翻譯結果保存在本 App 的本機儲存空間。羅馬拼音和拼音在本機計算，不需連網。</p>
+          </div>
+          <div lang="en">
+            <p>Lyric translation uses Apple’s built-in translation (iOS 18 and later) on your device; lyrics are not sent to the developer. The first time you use a language, iOS asks you to download it; languages are provided by Apple under Apple’s privacy policy. Translations are stored in the App’s local storage. Romanization and pinyin are computed on your device without a network connection.</p>
+          </div>
+        </section>
+
+        <section class="card policy-section" id="models">
+          <h2><span lang="zh-Hans">5. 模型下载</span><span lang="zh-Hant">5. 模型下載</span><span lang="en">5. Model Downloads</span></h2>
+          <div lang="zh-Hans">
+            <p>AI 歌词识别模型在你第一次使用时下载，来源是模型托管网站 Hugging Face（huggingface.co）、魔搭社区（modelscope.cn），以及 Hugging Face 的镜像（例如 hf-mirror.com）；中国大陆 App Store 版本还可能使用配置文件里列出的国内镜像。下载时，这些网站会看到你的 IP 地址和所请求的文件，适用它们各自的隐私政策；本应用不会向它们发送你的其他信息。下载的模型保存在设备上，可以在“设置”里删除。</p>
+          </div>
+          <div lang="zh-Hant">
+            <p>AI 歌詞辨識模型在你第一次使用時下載，來源是模型託管網站 Hugging Face（huggingface.co）、魔搭社區（modelscope.cn），以及 Hugging Face 的鏡像站（例如 hf-mirror.com）；中國大陸 App Store 版本還可能使用設定檔裡列出的中國大陸鏡像站。下載時，這些網站會看到你的 IP 位址和所要求的檔案，適用它們各自的隱私權政策；本 App 不會向它們傳送你的其他資訊。下載的模型保存在裝置上，可以在「設定」裡刪除。</p>
+          </div>
+          <div lang="en">
+            <p>The AI lyrics model downloads the first time you use it, from the model hosting sites Hugging Face (huggingface.co) and ModelScope (modelscope.cn), or from a Hugging Face mirror (for example hf-mirror.com); the China mainland App Store version may also use domestic mirrors listed in its configuration file. These sites see your IP address and the files requested, under their own privacy policies; the App sends them no other information about you. Downloaded models stay on your device and can be deleted in Settings.</p>
+          </div>
+        </section>
+
+        <section class="card policy-section" id="remote-config">
+          <h2><span lang="zh-Hans">6. 配置文件和服务器日志</span><span lang="zh-Hant">6. 設定檔和伺服器存取記錄</span><span lang="en">6. Remote Configuration and Server Logs</span><span class="tag"><span lang="zh-Hans">只涉及中国大陆 App Store 版本</span><span lang="zh-Hant">僅限中國大陸 App Store 版本</span><span lang="en">China mainland App Store only</span></span></h2>
+          <div lang="zh-Hans">
+            <p>中国大陆 App Store 版本会在启动和回到前台时（最多每 6 小时一次），从开发者的服务器 silnest.galaxyes.cn 读取一份公开的配置文件，内容是本地区功能说明、模型下载地址和功能开关。服务器位于中国大陆。请求只包含 App 的版本号，不包含账户、设备标识符或你的任何内容。</p>
+            <p>按照《中华人民共和国网络安全法》的要求，服务器的访问日志会记录访问时间、IP 地址、所请求的文件和 App 版本号，保存 190 天后自动删除（法律要求至少 6 个月）。这些日志只用于网络安全和排查故障，不用来识别个人，不用于广告或追踪，除法律要求外不提供给任何第三方。</p>
+            <p>中国大陆以外的 App Store 版本不连接这台服务器。</p>
+          </div>
+          <div lang="zh-Hant">
+            <p>中國大陸 App Store 版本會在啟動和回到前景時（最多每 6 小時一次），從開發者的伺服器 silnest.galaxyes.cn 讀取一份公開的設定檔，內容是該地區的功能說明、模型下載網址和功能開關。伺服器位於中國大陸。請求只包含 App 的版本號，不包含帳號、裝置識別碼或你的任何內容。</p>
+            <p>依照《中華人民共和國網路安全法》的要求，伺服器的存取記錄會記下存取時間、IP 位址、所要求的檔案和 App 版本號，保存 190 天後自動刪除（法律要求至少 6 個月）。這些記錄只用於網路安全和排除故障，不用來識別個人，不用於廣告或追蹤，除法律要求外不提供給任何第三方。</p>
+            <p>中國大陸以外的 App Store 版本不會連線到這台伺服器。</p>
+          </div>
+          <div lang="en">
+            <p>The China mainland App Store version reads a public configuration file from the developer’s server, silnest.galaxyes.cn, at launch and when it returns to the foreground (at most once every 6 hours). The file contains the regional feature notice, model download addresses and feature switches. The server is located in China mainland. Requests contain only the App’s version number, with no account, device identifier or content of yours.</p>
+            <p>As required by the Cybersecurity Law of the People’s Republic of China, the server’s access logs record the time, IP address, requested file and App version. Logs are kept for 190 days (the law requires at least six months) and then deleted automatically. They are used only for network security and troubleshooting, not to identify individuals or for advertising or tracking, and are not shared with any third party unless required by law.</p>
+            <p>Versions of the App from App Stores outside China mainland do not connect to this server.</p>
+          </div>
+        </section>
+
+        <section class="card policy-section" id="history">
+          <h2><span lang="zh-Hans">7. 播放记录</span><span lang="zh-Hant">7. 播放記錄</span><span lang="en">7. Listening History</span></h2>
+          <div lang="zh-Hans"><p>为了以后的智能随机播放和收听统计，本应用会在设备上记录播放历史：歌曲、结束播放的时间、收听时长、是否听完。这些记录只保存在你的设备上，不会上传；卸载本应用时一并删除。</p></div>
+          <div lang="zh-Hant"><p>為了日後的智慧隨機播放和收聽統計，本 App 會在裝置上記錄播放歷程：歌曲、結束播放的時間、收聽時長、是否聽完。這些記錄只保存在你的裝置上，不會上傳；刪除本 App 時一併刪除。</p></div>
+          <div lang="en"><p>To support future features such as smarter shuffle and listening statistics, the App keeps a listening history on your device: the song, when playback ended, how long you listened and whether the song finished. This history stays on your device, is never uploaded, and is deleted when you delete the App.</p></div>
+        </section>
+
+        <section class="card policy-section" id="collection">
+          <h2><span lang="zh-Hans">8. 数据收集、服务器、分析和追踪</span><span lang="zh-Hant">8. 資料收集、伺服器、分析和追蹤</span><span lang="en">8. Data Collection, Servers, Analytics and Tracking</span></h2>
+          <div lang="zh-Hans">
             <p>截至本政策生效日期，本应用：</p>
             <ul>
-              <li>不收集或上传用户的音乐文件、封面、歌词或本地转写内容；</li>
-              <li>不使用开发者自有服务器、数据库或云函数保存用户内容；</li>
-              <li>不使用 iCloud 或 CloudKit 同步用户音乐资料库；</li>
+              <li>不收集或上传你的音乐文件、封面、歌词、翻译、播放记录或识别结果；</li>
+              <li>不使用开发者的服务器、数据库或云函数保存你的内容；开发者的服务器只提供公开的配置文件，并按法律要求保存访问日志（见第 6 节）；</li>
+              <li>中国大陆以外的 App Store 版本不连接开发者的服务器；</li>
+              <li>不使用 iCloud 或 CloudKit 同步你的音乐资料库；</li>
               <li>不使用分析 SDK 或崩溃报告 SDK；</li>
               <li>不展示广告；</li>
               <li>不使用 IDFA 或其他广告标识符；</li>
               <li>不进行跨应用或跨网站追踪；</li>
               <li>不调用在线歌词、在线封面、第三方音乐数据库或外部 AI API。</li>
             </ul>
+            <p>如果你在 iPhone 的“设置 › 隐私与安全性 › 分析与改进”里打开了“与 App 开发者共享”，Apple 会按照它自己的规则，把不含个人身份的崩溃报告和使用统计提供给开发者。这部分由 Apple 收集和处理，开发者只用它来修复问题。</p>
           </div>
-          <div class="lang-en block">
+          <div lang="zh-Hant">
+            <p>截至本政策生效日期，本 App：</p>
+            <ul>
+              <li>不收集或上傳你的音樂檔案、封面、歌詞、翻譯、播放記錄或辨識結果；</li>
+              <li>不使用開發者的伺服器、資料庫或雲端函式保存你的內容；開發者的伺服器只提供公開的設定檔，並依法律要求保存存取記錄（見第 6 節）；</li>
+              <li>中國大陸以外的 App Store 版本不會連線到開發者的伺服器；</li>
+              <li>不使用 iCloud 或 CloudKit 同步你的音樂資料庫；</li>
+              <li>不使用分析 SDK 或當機報告 SDK；</li>
+              <li>不顯示廣告；</li>
+              <li>不使用 IDFA 或其他廣告識別碼；</li>
+              <li>不進行跨 App 或跨網站追蹤；</li>
+              <li>不呼叫線上歌詞、線上封面、第三方音樂資料庫或外部 AI API。</li>
+            </ul>
+            <p>如果你在 iPhone 的「設定 › 隱私權與安全性 › 分析與改進功能」裡開啟了「與 App 開發者分享」，Apple 會依照它自己的規則，把不含個人身分的當機報告和使用統計提供給開發者。這部分由 Apple 收集和處理，開發者只用它來修正問題。</p>
+          </div>
+          <div lang="en">
             <p>As of the effective date of this policy, the App:</p>
             <ul>
-              <li>does not collect or upload music files, artwork, lyrics, or local transcription content;</li>
-              <li>does not use developer-operated servers, databases, or cloud functions to store user content;</li>
-              <li>does not use iCloud or CloudKit to synchronize the user's music library;</li>
-              <li>does not use analytics or crash-reporting SDKs;</li>
-              <li>does not display advertising;</li>
-              <li>does not use IDFA or other advertising identifiers;</li>
-              <li>does not track users across apps or websites; and</li>
-              <li>does not call online lyrics, artwork, third-party music databases, or external AI APIs.</li>
+              <li>does not collect or upload your music files, covers, lyrics, translations, listening history or recognition results;</li>
+              <li>does not use developer servers, databases or cloud functions to store your content; the developer’s server only provides a public configuration file and keeps access logs as required by law (see section 6);</li>
+              <li>outside the China mainland App Store, does not connect to the developer’s server;</li>
+              <li>does not use iCloud or CloudKit to sync your music library;</li>
+              <li>does not use analytics SDKs or crash reporting SDKs;</li>
+              <li>does not show ads;</li>
+              <li>does not use the IDFA or other advertising identifiers;</li>
+              <li>does not track you across apps or websites; and</li>
+              <li>does not call online lyrics, online cover, third-party music database or external AI APIs.</li>
             </ul>
+            <p>If you turn on “Share With App Developers” in Settings › Privacy &amp; Security › Analytics &amp; Improvements on your iPhone, Apple provides the developer with crash reports and usage statistics that do not identify you, under Apple’s own rules. Apple collects and processes this data; the developer uses it only to fix problems.</p>
           </div>
         </section>
 
-        <section class="policy-section" id="permissions">
-          <h2><span class="lang-zh">5. 系统权限与平台功能</span><span class="lang-en">5. System Permissions and Platform Features</span></h2>
-          <div class="lang-zh block">
-            <p>本应用使用系统文件选择界面，由用户主动选择需要导入的文件。本应用不请求麦克风、相机、照片资料库、位置、通知、本地网络或 App Tracking Transparency 权限。</p>
-            <p>本应用启用 iOS 后台音频能力，以便在应用进入后台时继续播放，并通过锁屏界面、控制中心和兼容的系统媒体界面提供播放信息与控制。这些系统媒体功能不属于推送通知。</p>
-            <p>本应用可以通过 iOS 系统音频路由向兼容的耳机、扬声器或 AirPlay 设备播放音频。本应用不会自行扫描、识别或连接附近的蓝牙设备，也不请求 Core Bluetooth 权限。</p>
+        <section class="card policy-section" id="permissions">
+          <h2><span lang="zh-Hans">9. 系统权限与平台功能</span><span lang="zh-Hant">9. 系統權限與平台功能</span><span lang="en">9. System Permissions and Platform Features</span></h2>
+          <div lang="zh-Hans">
+            <p>本应用不请求麦克风、相机、位置、通知、本地网络或 App 跟踪透明度权限。选择照片使用系统照片选择器，不需要照片权限；你第一次把封面存到相册时，iOS 会请求“添加到相簿”的权限，这个权限只能写入，不能读取你的相册。</p>
+            <p>本应用启用 iOS 后台音频能力，以便在应用进入后台时继续播放，并通过锁定屏幕、控制中心和兼容的系统媒体界面提供播放信息与控制。这些系统媒体功能不属于推送通知。</p>
+            <p>本应用可以通过 iOS 系统音频路由向兼容的耳机、扬声器或 AirPlay 设备播放音频。本应用不会自行扫描、识别或连接附近的蓝牙设备，也不请求蓝牙权限。</p>
           </div>
-          <div class="lang-en block">
-            <p>The App uses the system file picker, allowing users to choose files for import. The App does not request microphone, camera, photo library, location, notification, local network, or App Tracking Transparency permissions.</p>
-            <p>The App enables the iOS background-audio capability so playback can continue while the App is in the background, with playback information and controls available on the Lock Screen, Control Center, and compatible system media surfaces. These media features are not push notifications.</p>
-            <p>The App can play audio through iOS system audio routing to compatible headphones, speakers, or AirPlay devices. It does not independently scan for, identify, or connect to nearby Bluetooth devices and does not request Core Bluetooth access.</p>
+          <div lang="zh-Hant">
+            <p>本 App 不要求麥克風、相機、位置、通知、區域網路或 App 追蹤透明度權限。選擇照片使用系統照片挑選器，不需要照片權限；你第一次把封面存到相簿時，iOS 會要求「加入相簿」的權限，這個權限只能寫入，無法讀取你的相簿。</p>
+            <p>本 App 啟用 iOS 背景音訊功能，讓 App 進入背景時繼續播放，並在鎖定畫面、控制中心和相容的系統媒體介面提供播放資訊與控制。這些系統媒體功能不屬於推播通知。</p>
+            <p>本 App 可以透過 iOS 系統音訊路由，在相容的耳機、揚聲器或 AirPlay 裝置上播放音訊。本 App 不會自行掃描、識別或連接附近的藍牙裝置，也不要求藍牙權限。</p>
           </div>
-        </section>
-
-        <section class="policy-section" id="retention">
-          <h2><span class="lang-zh">6. 本地数据保存与删除</span><span class="lang-en">6. Local Data Retention and Deletion</span></h2>
-          <div class="lang-zh block">
-            <p>导入的音乐副本、音乐资料、歌词、设置与转写结果保存在用户设备上的本应用私有存储中，直至用户在本应用内删除相关内容，或卸载本应用。</p>
-            <p>卸载本应用通常会删除其应用容器中的本地数据。根据用户的设备备份、迁移或恢复设置，iOS 或用户选择的备份服务可能保留应用数据的备份副本；此类系统级备份由平台和用户设置控制。</p>
-          </div>
-          <div class="lang-en block">
-            <p>Imported music copies, library information, lyrics, settings, and transcription results remain in the App's private on-device storage until the user deletes the relevant content within the App or uninstalls the App.</p>
-            <p>Uninstalling the App normally removes local data in its app container. Depending on device backup, migration, or restore settings, iOS or a backup service selected by the user may retain backup copies. Such system-level backups are controlled by the platform and the user's settings.</p>
+          <div lang="en">
+            <p>The App does not request microphone, camera, location, notification, local network or App Tracking Transparency permission. Choosing a photo uses the system photo picker and needs no photo permission. The first time you save a cover to Photos, iOS asks for “Add to Photos” permission, which can only add images and cannot read your library.</p>
+            <p>The App uses the iOS background-audio capability so playback can continue while the App is in the background, with playback information and controls on the Lock Screen, in Control Center and on compatible system media surfaces. These media features are not push notifications.</p>
+            <p>The App can play audio through iOS system audio routing to compatible headphones, speakers or AirPlay devices. It does not scan for, identify or connect to nearby Bluetooth devices by itself and does not request Bluetooth permission.</p>
           </div>
         </section>
 
-        <section class="policy-section" id="support">
-          <h2><span class="lang-zh">7. 技术支持通信</span><span class="lang-en">7. Support Communications</span></h2>
-          <div class="lang-zh block">
-            <p>本网站不提供在线表单，也不会自动收集问题反馈。当用户主动通过电子邮件联系开发者时，开发者会收到用户选择提供的邮箱地址、邮件内容和附件。</p>
-            <p>这些信息仅用于回复支持请求、调查问题、改进本应用或处理用户提出的其他事项。除非法律要求，或为发送和接收电子邮件而由邮件服务提供商进行必要处理，开发者不会出售这些信息，也不会将其用于广告或跨服务追踪。</p>
-            <div class="note">请不要在支持邮件中发送音乐文件、歌词文件、账户密码、身份证件或其他不必要的敏感信息。</div>
+        <section class="card policy-section" id="retention">
+          <h2><span lang="zh-Hans">10. 本地数据保存与删除</span><span lang="zh-Hant">10. 本機資料的保存與刪除</span><span lang="en">10. Local Data Storage and Deletion</span></h2>
+          <div lang="zh-Hans">
+            <p>导入的音乐副本、音乐资料、歌词、翻译、封面、设置、识别结果、播放记录和下载的模型，都保存在设备上本应用自己的存储空间中，直到你在本应用里删除，或卸载本应用。歌曲、歌词文件和封面原图放在“文件”App 里的“声藏阁”文件夹，你也可以在那里直接查看和管理。下载的模型可以在“设置”里单独删除。</p>
+            <p>卸载本应用通常会删除它在设备上的全部数据。根据你的备份、迁移或恢复设置，iOS 或你选择的备份服务可能保留应用数据的备份副本；这类系统级备份由平台和你的设置控制。</p>
           </div>
-          <div class="lang-en block">
-            <p>This website does not provide an online submission form and does not automatically collect feedback. When a user voluntarily contacts the developer by email, the developer receives the email address, message content, and attachments the user chooses to provide.</p>
-            <p>This information is used only to respond to support requests, investigate issues, improve the App, or address other matters raised by the user. It is not sold or used for advertising or cross-service tracking, except for processing required by email service providers to transmit and receive the communication or where required by law.</p>
-            <div class="note">Do not send music files, lyric files, account passwords, identity documents, or other unnecessary sensitive information in support emails.</div>
+          <div lang="zh-Hant">
+            <p>匯入的音樂副本、音樂資料、歌詞、翻譯、封面、設定、辨識結果、播放記錄和下載的模型，都保存在裝置上本 App 自己的儲存空間，直到你在本 App 裡刪除，或刪除本 App。歌曲、歌詞檔和封面原圖放在「檔案」App 裡的「聲藏閣」資料夾，你也可以在那裡直接查看和管理。下載的模型可以在「設定」裡單獨刪除。</p>
+            <p>刪除本 App 通常會刪除它在裝置上的全部資料。依你的備份、移轉或回復設定，iOS 或你選擇的備份服務可能保留 App 資料的備份副本；這類系統層級的備份由平台和你的設定控制。</p>
           </div>
-        </section>
-
-        <section class="policy-section" id="children">
-          <h2><span class="lang-zh">8. 儿童隐私</span><span class="lang-en">8. Children's Privacy</span></h2>
-          <div class="lang-zh block">
-            <p>本应用不面向儿童收集个人信息，也不提供账户、社交网络、广告或在线用户内容服务。如果监护人认为儿童通过支持邮件提供了不必要的个人信息，可以联系开发者请求删除相关通信记录。</p>
-          </div>
-          <div class="lang-en block">
-            <p>The App does not collect personal information from children and does not provide accounts, social networking, advertising, or online user-content services. A guardian who believes a child provided unnecessary personal information in a support email may contact the developer to request deletion of the relevant correspondence.</p>
+          <div lang="en">
+            <p>Imported music copies, library information, lyrics, translations, covers, settings, recognition results, listening history and downloaded models are stored in the App’s own storage on your device until you delete them in the App or delete the App. Songs, lyric files and original cover images are kept in the SilNest folder in the Files app, where you can also view and manage them. Downloaded models can be deleted separately in Settings.</p>
+            <p>Deleting the App normally removes all of its data on your device. Depending on your backup, migration or restore settings, iOS or a backup service you choose may keep backup copies of app data; such system-level backups are controlled by the platform and your settings.</p>
           </div>
         </section>
 
-        <section class="policy-section" id="security">
-          <h2><span class="lang-zh">9. 安全说明</span><span class="lang-en">9. Security</span></h2>
-          <div class="lang-zh block">
-            <p>本应用通过 iOS 应用沙盒与系统文件选择机制限制数据访问范围，并以本地处理方式减少音乐内容传输风险。但任何设备或软件系统都无法保证绝对安全。用户应保护设备解锁凭证，并及时安装系统安全更新。</p>
+        <section class="card policy-section" id="support-email">
+          <h2><span lang="zh-Hans">11. 技术支持通信</span><span lang="zh-Hant">11. 技術支援通訊</span><span lang="en">11. Support Communications</span></h2>
+          <div lang="zh-Hans">
+            <p>本网站不提供在线表单，也不会自动收集问题反馈。当你主动通过电子邮件联系开发者时，开发者会收到你选择提供的邮箱地址、邮件内容和附件。</p>
+            <p>这些信息只用于回复支持请求、调查问题、改进本应用或处理你提出的其他事项。除法律要求，或邮件服务商为收发邮件进行的必要处理外，开发者不会出售这些信息，也不会把它们用于广告或跨服务追踪。</p>
+            <p>请不要在支持邮件中发送音乐文件、歌词文件、账户密码、身份证件或其他不必要的敏感信息。</p>
           </div>
-          <div class="lang-en block">
-            <p>The App relies on the iOS app sandbox and system file picker to limit access and uses local processing to reduce risks associated with transmitting music content. No device or software system can guarantee absolute security. Users should protect device credentials and install system security updates.</p>
+          <div lang="zh-Hant">
+            <p>本網站不提供線上表單，也不會自動收集問題回報。當你主動透過電子郵件聯絡開發者時，開發者會收到你選擇提供的電子郵件地址、郵件內容和附件。</p>
+            <p>這些資訊只用於回覆支援請求、調查問題、改進本 App 或處理你提出的其他事項。除法律要求，或郵件服務供應商為收發郵件進行的必要處理外，開發者不會出售這些資訊，也不會把它們用於廣告或跨服務追蹤。</p>
+            <p>請不要在支援郵件中傳送音樂檔案、歌詞檔案、帳號密碼、身分證件或其他不必要的敏感資訊。</p>
+          </div>
+          <div lang="en">
+            <p>This website has no online form and does not collect feedback automatically. When you choose to email the developer, the developer receives the email address, message and attachments you decide to send.</p>
+            <p>This information is used only to answer support requests, investigate problems, improve the App or handle other matters you raise. It is not sold or used for advertising or cross-service tracking, except for the processing email providers need to deliver messages or where required by law.</p>
+            <p>Please do not send music files, lyric files, account passwords, identity documents or other unnecessary sensitive information in support emails.</p>
           </div>
         </section>
 
-        <section class="policy-section" id="changes">
-          <h2><span class="lang-zh">10. 本政策的更新</span><span class="lang-en">10. Changes to This Policy</span></h2>
-          <div class="lang-zh block">
-            <p>如果本应用的数据处理方式、功能或第三方依赖发生变化，本政策可能更新。更新后的政策将在本页面发布，并标明新的生效日期或最后更新日期。若变化影响 App Store 隐私披露，开发者也会相应更新 App Store Connect 中的信息。</p>
+        <section class="card policy-section" id="children">
+          <h2><span lang="zh-Hans">12. 儿童隐私</span><span lang="zh-Hant">12. 兒童隱私</span><span lang="en">12. Children’s Privacy</span></h2>
+          <div lang="zh-Hans"><p>本应用不面向儿童收集个人信息，也不提供账户、社交网络、广告或在线用户内容服务。如果监护人认为儿童通过支持邮件提供了不必要的个人信息，可以联系开发者删除相关通信记录。</p></div>
+          <div lang="zh-Hant"><p>本 App 不針對兒童收集個人資料，也不提供帳號、社群網路、廣告或線上使用者內容服務。如果監護人認為兒童透過支援郵件提供了不必要的個人資料，可以聯絡開發者刪除相關通訊記錄。</p></div>
+          <div lang="en"><p>The App does not collect personal information from children and offers no accounts, social networking, advertising or online user-content services. A guardian who believes a child sent unnecessary personal information in a support email may contact the developer to have that correspondence deleted.</p></div>
+        </section>
+
+        <section class="card policy-section" id="security">
+          <h2><span lang="zh-Hans">13. 安全说明</span><span lang="zh-Hant">13. 安全說明</span><span lang="en">13. Security</span></h2>
+          <div lang="zh-Hans"><p>本应用依靠 iOS 应用沙盒、系统文件选择界面和照片选择器限制可以访问的范围，并以本地处理减少传输音乐内容的风险。但任何设备或软件都无法保证绝对安全，请保护好设备的解锁密码，并及时安装系统安全更新。</p></div>
+          <div lang="zh-Hant"><p>本 App 依靠 iOS App 沙盒、系統檔案挑選介面和照片挑選器限制可存取的範圍，並以本機處理降低傳輸音樂內容的風險。但任何裝置或軟體都無法保證絕對安全，請保護好裝置的解鎖密碼，並及時安裝系統安全性更新。</p></div>
+          <div lang="en"><p>The App relies on the iOS app sandbox, the system file picker and the photo picker to limit what it can access, and processes content locally to reduce the risks of transmitting your music. No device or software can guarantee absolute security; please protect your device passcode and install system security updates promptly.</p></div>
+        </section>
+
+        <section class="card policy-section" id="changes">
+          <h2><span lang="zh-Hans">14. 本政策的更新</span><span lang="zh-Hant">14. 本政策的更新</span><span lang="en">14. Changes to This Policy</span></h2>
+          <div lang="zh-Hans"><p>如果本应用的数据处理方式、功能或第三方依赖发生变化，本政策可能更新。更新后的政策会在本页面发布，并标明新的生效日期，变化写在下面的更新记录里。如果变化影响 App Store 的隐私信息，开发者也会同步更新 App Store Connect 里的内容。</p></div>
+          <div lang="zh-Hant"><p>如果本 App 的資料處理方式、功能或第三方相依項目有所變更，本政策可能更新。更新後的政策會在本頁面發布，並標明新的生效日期，變更內容寫在下方的更新記錄。如果變更影響 App Store 的隱私權資訊，開發者也會同步更新 App Store Connect 裡的內容。</p></div>
+          <div lang="en"><p>This policy may be updated if the App’s data practices, features or third-party dependencies change. The revised policy will be published on this page with a new effective date, and the changes will be listed in the revision history below. If a change affects the App Store privacy information, the developer will update App Store Connect as well.</p></div>
+        </section>
+
+        <section class="card policy-section" id="contact">
+          <h2><span lang="zh-Hans">15. 联系开发者</span><span lang="zh-Hant">15. 聯絡開發者</span><span lang="en">15. Contact the Developer</span></h2>
+          <div lang="zh-Hans">
+            <p>开发者：Canyuan Ye<br>隐私与技术支持邮箱：<a href="mailto:canyuanye@gmail.com">canyuanye@gmail.com</a></p>
+            <p>联系时请在主题中注明“SilNest Privacy”或“声藏阁隐私”，并只提供处理请求所需的信息。</p>
           </div>
-          <div class="lang-en block">
-            <p>This policy may be updated if the App's data practices, features, or third-party dependencies change. The revised policy will be published on this page with a new effective or last-updated date. If a change affects App Store privacy disclosures, the developer will also update the corresponding information in App Store Connect.</p>
+          <div lang="zh-Hant">
+            <p>開發者：Canyuan Ye<br>隱私權與技術支援信箱：<a href="mailto:canyuanye@gmail.com">canyuanye@gmail.com</a></p>
+            <p>聯絡時請在主旨註明「SilNest Privacy」或「聲藏閣隱私」，並只提供處理請求所需的資訊。</p>
+          </div>
+          <div lang="en">
+            <p>Developer: Canyuan Ye<br>Privacy and support email: <a href="mailto:canyuanye@gmail.com">canyuanye@gmail.com</a></p>
+            <p>Please include “SilNest Privacy” in the subject and send only the information needed to handle your request.</p>
+          </div>
+          <div class="actions">
+            <a class="button primary" href="mailto:canyuanye@gmail.com?subject=SilNest%20Privacy"><span lang="zh-Hans">发送隐私相关邮件</span><span lang="zh-Hant">寄送隱私權相關郵件</span><span lang="en">Email about privacy</span></a>
+            <a class="button" href="../support/"><span lang="zh-Hans">前往技术支持</span><span lang="zh-Hant">前往技術支援</span><span lang="en">Go to Support</span></a>
           </div>
         </section>
 
-        <section class="policy-section" id="contact">
-          <h2><span class="lang-zh">11. 联系开发者</span><span class="lang-en">11. Contact the Developer</span></h2>
-          <div class="lang-zh block">
-            <p>开发者：Canyuan Ye</p>
-            <p>隐私与技术支持邮箱：<a href="mailto:canyuanye@gmail.com?subject=%5BSilNest%20Privacy%5D">canyuanye@gmail.com</a></p>
-            <p>联系时请在主题中注明“SilNest Privacy”或“声藏隐私”，并仅提供处理请求所需的信息。</p>
-          </div>
-          <div class="lang-en block">
-            <p>Developer: Canyuan Ye</p>
-            <p>Privacy and support email: <a href="mailto:canyuanye@gmail.com?subject=%5BSilNest%20Privacy%5D">canyuanye@gmail.com</a></p>
-            <p>Include “SilNest Privacy” in the subject and provide only the information necessary to handle your request.</p>
-          </div>
-          <div class="hero-actions">
-            <a class="button primary" href="mailto:canyuanye@gmail.com?subject=%5BSilNest%20Privacy%5D">
-              <span class="lang-zh">发送隐私相关邮件</span>
-              <span class="lang-en">Email About Privacy</span>
-            </a>
-            <a class="button ghost" href="../support/">
-              <span class="lang-zh">前往技术支持</span>
-              <span class="lang-en">Go to Support</span>
-            </a>
-          </div>
+        <section class="card policy-section" id="revisions">
+          <h2><span lang="zh-Hans">更新记录</span><span lang="zh-Hant">更新記錄</span><span lang="en">Revision History</span></h2>
+          <ul class="history">
+            <li>
+              <time datetime="2026-12-16"><span lang="zh-Hans">2026 年 12 月 16 日</span><span lang="zh-Hant">2026 年 12 月 16 日</span><span lang="en">December 16, 2026</span></time>
+              <span lang="zh-Hans">随 1.5 更新：应用改名“声藏阁”；说明模型下载、中国大陆版本的配置文件和服务器日志、歌词翻译、播放记录、“用声藏阁打开”和照片选择器；最低系统改为 iOS 15.0。</span>
+              <span lang="zh-Hant">隨 1.5 更新：App 改名「聲藏閣」；說明模型下載、中國大陸版本的設定檔和伺服器存取記錄、歌詞翻譯、播放記錄、「用聲藏閣開啟」和照片挑選器；最低系統改為 iOS 15.0。</span>
+              <span lang="en">Updated for 1.5: the Chinese name became <span lang="zh-CN">声藏阁</span>; added model downloads, the China mainland configuration file and server logs, lyric translation, listening history, Open with SilNest and the photo picker; minimum iOS is now 15.0.</span>
+            </li>
+            <li>
+              <time datetime="2026-08-06"><span lang="zh-Hans">2026 年 8 月 6 日</span><span lang="zh-Hant">2026 年 8 月 6 日</span><span lang="en">August 6, 2026</span></time>
+              <span lang="zh-Hans">第一版。</span><span lang="zh-Hant">第一版。</span><span lang="en">First version.</span>
+            </li>
+          </ul>
         </section>
-      </article>
-    </section>
+      </div>
+    </div>
   </main>
+
   <footer class="footer">
-  <div class="site-shell footer-inner">
-    <p>
-      © 2026 Canyuan Ye · 声藏 · SilNest<br>
-      <span class="lang-zh">面向 iOS 17.0 及更高版本。</span>
-      <span class="lang-en">Designed for iOS 17.0 and later.</span>
-    </p>
-
-    <a href="https://yecanyuan.com/">
-  <span class="lang-zh">返回作品集</span>
-  <span class="lang-en">Portfolio Home</span>
-</a>
-
-    <nav class="footer-links" aria-label="Footer navigation">
-      <a href="../">
-        <span class="lang-zh">应用介绍</span>
-        <span class="lang-en">App</span>
-      </a>
-      <a href="./">
-        <span class="lang-zh">隐私政策</span>
-        <span class="lang-en">Privacy Policy</span>
-      </a>
-      <a href="../support/">
-        <span class="lang-zh">技术支持</span>
-        <span class="lang-en">Support</span>
-      </a>
-      <a href="mailto:canyuanye@gmail.com">canyuanye@gmail.com</a>
-    </nav>
-  </div>
-</footer>
-  <script src="../app-pages.js"></script>
+    <div class="site-shell footer-inner">
+      <div>
+        <p>© 2026 Canyuan Ye · <span lang="zh-Hans">声藏阁 SilNest</span><span lang="zh-Hant">聲藏閣 SilNest</span><span lang="en">SilNest</span><br>
+          <span lang="zh-Hans">支持 iOS 15.0 及更高版本。</span><span lang="zh-Hant">支援 iOS 15.0 及更新版本。</span><span lang="en">Requires iOS 15.0 or later.</span></p>
+        <p class="icp"><span lang="zh-Hans">声藏阁 App 备案号：</span><span lang="zh-Hant">聲藏閣 App 備案號：</span><span lang="en">App ICP filing (China mainland): </span><a lang="zh-CN" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">闽ICP备2026051545号-1A</a></p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="../"><span lang="zh-Hans">应用介绍</span><span lang="zh-Hant">應用介紹</span><span lang="en">App</span></a>
+        <a href="./"><span lang="zh-Hans">隐私政策</span><span lang="zh-Hant">隱私權政策</span><span lang="en">Privacy Policy</span></a>
+        <a href="../support/"><span lang="zh-Hans">技术支持</span><span lang="zh-Hant">技術支援</span><span lang="en">Support</span></a>
+        <a href="https://yecanyuan.com/"><span lang="zh-Hans">作品集</span><span lang="zh-Hant">作品集</span><span lang="en">Portfolio</span></a>
+        <a href="mailto:canyuanye@gmail.com">canyuanye@gmail.com</a>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>

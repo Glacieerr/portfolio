@@ -1,266 +1,399 @@
 <!doctype html>
-<html lang="zh-CN" data-site-lang="zh">
+<html lang="zh-Hans" data-site-lang="zh-Hans"
+  data-title-zh-hans="技术支持｜声藏阁 SilNest"
+  data-title-zh-hant="技術支援｜聲藏閣 SilNest"
+  data-title-en="Support · SilNest">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#07101d">
-  <meta name="description" content="声藏 · SilNest 技术支持：常见问题、问题报告、功能建议与联系信息。">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0c12">
+  <meta name="description" content="声藏阁（SilNest）技术支持：常见问题、问题报告、功能建议，以及不同 iOS 版本之间的差异。">
   <link rel="canonical" href="https://yecanyuan.com/apps/silnest/support/">
+  <link rel="icon" type="image/png" sizes="64x64" href="../assets/icon-64.png">
+  <link rel="apple-touch-icon" href="../assets/icon-180.png">
   <link rel="stylesheet" href="../app-pages.css">
-  <title>技术支持｜声藏 · SilNest</title>
+  <script src="../app-pages.js"></script>
+  <title>技术支持｜声藏阁 SilNest</title>
 </head>
 <body>
-  <a class="skip-link" href="#main-content">
-  <span class="lang-zh">跳到主要内容</span>
-  <span class="lang-en">Skip to main content</span>
-</a>
+  <a class="skip-link" href="#main-content"><span lang="zh-Hans">跳到主要内容</span><span lang="zh-Hant">跳到主要內容</span><span lang="en">Skip to main content</span></a>
 
-<header class="site-header">
-  <div class="site-shell header-inner">
-    <a class="brand" href="../" aria-label="声藏 · SilNest">
-      <span class="brand-mark" aria-hidden="true">
-        <img src="../assets/app-icon.png" alt="">
-      </span>
-      <span class="brand-name">
-        <strong>声藏 · SilNest</strong>
-        <span>
-          <span class="lang-zh">本地音乐，私密聆听</span>
-          <span class="lang-en">Local music, private listening</span>
+  <header class="site-header">
+    <div class="site-shell header-inner">
+      <a class="brand" href="../">
+        <span class="brand-mark"><img src="../assets/icon-128.png" alt="" width="40" height="40"></span>
+        <span class="brand-name">
+          <strong><span lang="zh-Hans">声藏阁</span><span lang="zh-Hant">聲藏閣</span><span lang="en">SilNest</span></strong>
+          <small><span lang="zh-Hans">SilNest · 本地音乐播放器</span><span lang="zh-Hant">SilNest · 本機音樂播放器</span><span lang="en">Offline music player</span></small>
         </span>
-      </span>
-    </a>
-
-    <a href="https://yecanyuan.com/">
-      <span class="lang-zh">作品集</span>
-      <span class="lang-en">Portfolio</span>
-    </a>
-
-    <div class="header-actions">
-      <nav class="main-nav" aria-label="Primary navigation">
-        <a href="../" >
-          <span class="lang-zh">应用</span>
-          <span class="lang-en">App</span>
-        </a>
-        <a href="../privacy/" >
-          <span class="lang-zh">隐私政策</span>
-          <span class="lang-en">Privacy</span>
-        </a>
-        <a href="./" aria-current="page">
-          <span class="lang-zh">技术支持</span>
-          <span class="lang-en">Support</span>
-        </a>
-      </nav>
-
-      <div class="language-switcher" aria-label="Language">
-        <button type="button" data-language="zh" aria-pressed="true">中</button>
-        <button type="button" data-language="en" aria-pressed="false">EN</button>
+      </a>
+      <div class="header-actions">
+        <nav class="main-nav" id="main-nav" aria-label="SilNest">
+          <a href="../"><span lang="zh-Hans">应用</span><span lang="zh-Hant">應用</span><span lang="en">App</span></a>
+          <a href="../privacy/"><span lang="zh-Hans">隐私政策</span><span lang="zh-Hant">隱私權政策</span><span lang="en">Privacy</span></a>
+          <a href="./" aria-current="page"><span lang="zh-Hans">技术支持</span><span lang="zh-Hant">技術支援</span><span lang="en">Support</span></a>
+          <a class="ext" href="https://yecanyuan.com/"><span lang="zh-Hans">作品集</span><span lang="zh-Hant">作品集</span><span lang="en">Portfolio</span></a>
+        </nav>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-language="zh-Hans" aria-pressed="true" aria-label="简体中文">简</button>
+          <button type="button" data-language="zh-Hant" aria-pressed="false" aria-label="繁體中文">繁</button>
+          <button type="button" data-language="en" aria-pressed="false" aria-label="English">EN</button>
+        </div>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-controls="main-nav" aria-expanded="false" aria-label="Menu"><span></span><span></span><span></span></button>
       </div>
-
-      <button
-        class="mobile-nav-toggle"
-        type="button"
-        data-nav-toggle
-        aria-label="Toggle navigation"
-        aria-expanded="false"
-      >
-        <span></span><span></span><span></span>
-      </button>
     </div>
-  </div>
-</header>
+  </header>
+
   <main id="main-content">
     <section class="site-shell page-hero">
-      <div class="eyebrow">
-        <span class="lang-zh">技术支持与反馈</span>
-        <span class="lang-en">Support and Feedback</span>
-      </div>
-
-      <h1>
-        <span class="lang-zh">遇到问题，<span class="gradient-text">这里是起点。</span></span>
-        <span class="lang-en">When something goes wrong, <span class="gradient-text">start here.</span></span>
-      </h1>
-
-      <p class="page-lead lang-zh block">查看常见问题，报告可复现的错误，或提交你希望在未来版本中看到的改进建议。</p>
-      <p class="page-lead lang-en block">Review common troubleshooting, report reproducible issues, or suggest improvements for future versions.</p>
-
-      <div class="page-meta">
-        <span class="meta-chip">iOS 17.0+</span>
-        <span class="meta-chip"><span class="lang-zh">支持邮箱：canyuanye@gmail.com</span><span class="lang-en">Support: canyuanye@gmail.com</span></span>
+      <div class="eyebrow"><span lang="zh-Hans">技术支持与反馈</span><span lang="zh-Hant">技術支援與意見回饋</span><span lang="en">Support &amp; Feedback</span></div>
+      <h1><span lang="zh-Hans">遇到问题，这里是起点。</span><span lang="zh-Hant">遇到問題，從這裡開始。</span><span lang="en">When something goes wrong, start here.</span></h1>
+      <p class="page-lead" lang="zh-Hans">先看看常见问题；也可以报告能复现的错误，或者告诉我你希望以后加上的功能。</p>
+      <p class="page-lead" lang="zh-Hant">先看看常見問題；也可以回報能重現的錯誤，或者告訴我你希望日後加入的功能。</p>
+      <p class="page-lead" lang="en">Check the common questions first. You can also report a problem you can reproduce, or suggest something you’d like to see in a future version.</p>
+      <div class="chips">
+        <span class="chip teal">iOS 15.0+</span>
+        <span class="chip"><span lang="zh-Hans">支持邮箱：</span><span lang="zh-Hant">支援信箱：</span><span lang="en">Support: </span>canyuanye@gmail.com</span>
+        <span class="chip violet"><span lang="zh-Hans">简体中文 · 繁體中文 · English 都可以</span><span lang="zh-Hant">简体中文 · 繁體中文 · English 都可以</span><span lang="en">Write in English or Chinese</span></span>
       </div>
     </section>
 
-    <section class="site-shell support-grid" aria-label="Contact options">
-      <article class="contact-card">
-        <h2><span class="lang-zh">报告问题</span><span class="lang-en">Report a Problem</span></h2>
-        <p class="lang-zh block">邮件模板会提示你提供版本、设备和复现步骤。请勿附加音乐文件或不必要的个人信息。</p>
-        <p class="lang-en block">The email template asks for version, device, and reproduction steps. Do not attach music files or unnecessary personal information.</p>
-        <div class="hero-actions">
-          <a class="button primary" href="mailto:canyuanye@gmail.com?subject=%5BSilNest%20Bug%20Report%5D&body=App%20version%3A%0AiOS%20version%3A%0ADevice%20model%3A%0AWhat%20happened%3A%0ASteps%20to%20reproduce%3A%0AExpected%20result%3A%0A">
-            <span class="lang-zh">创建问题报告邮件</span>
-            <span class="lang-en">Create Bug Report</span>
-          </a>
-        </div>
-      </article>
-
-      <article class="contact-card">
-        <h2><span class="lang-zh">提出功能建议</span><span class="lang-en">Suggest a Feature</span></h2>
-        <p class="lang-zh block">说明你希望解决的问题、使用场景和理想流程，便于评估建议。</p>
-        <p class="lang-en block">Describe the problem, use case, and ideal workflow so the suggestion can be evaluated.</p>
-        <div class="hero-actions">
-          <a class="button primary" href="mailto:canyuanye@gmail.com?subject=%5BSilNest%20Feature%20Request%5D&body=Feature%20idea%3A%0AWhy%20it%20would%20help%3A%0AExample%20workflow%3A%0A">
-            <span class="lang-zh">创建功能建议邮件</span>
-            <span class="lang-en">Create Feature Request</span>
-          </a>
-        </div>
-      </article>
+    <section class="site-shell section" aria-label="Contact">
+      <div class="support-grid">
+        <article class="card contact-card">
+          <h2><span lang="zh-Hans">报告问题</span><span lang="zh-Hant">回報問題</span><span lang="en">Report a problem</span></h2>
+          <p lang="zh-Hans">邮件模板会提示你写上版本、设备和复现步骤。请不要附上音乐文件或不必要的个人信息。</p>
+          <p lang="zh-Hant">郵件範本會提示你寫上版本、裝置和重現步驟。請不要附上音樂檔案或不必要的個人資料。</p>
+          <p lang="en">The email template asks for the version, device and steps to reproduce. Please don’t attach music files or unnecessary personal information.</p>
+          <div class="actions">
+            <a class="button primary" lang="zh-Hans" href="mailto:canyuanye@gmail.com?subject=%5BSilNest%20Bug%20Report%5D&amp;body=App%20%E7%89%88%E6%9C%AC%E5%92%8C%E6%9E%84%E5%BB%BA%E5%8F%B7%EF%BC%88%E8%AE%BE%E7%BD%AE%20%E2%80%BA%20%E6%94%AF%E6%8C%81%E4%B8%8E%E5%85%B3%E4%BA%8E%20%E2%80%BA%20%E7%89%88%E6%9C%AC%EF%BC%89%EF%BC%9A%0AiOS%20%E7%89%88%E6%9C%AC%EF%BC%9A%0A%E8%AE%BE%E5%A4%87%E5%9E%8B%E5%8F%B7%EF%BC%9A%0AApp%20Store%20%E5%9B%BD%E5%AE%B6%E6%88%96%E5%9C%B0%E5%8C%BA%EF%BC%9A%0A%E5%8F%91%E7%94%9F%E4%BA%86%E4%BB%80%E4%B9%88%EF%BC%9A%0A%E5%A4%8D%E7%8E%B0%E6%AD%A5%E9%AA%A4%EF%BC%9A%0A%E9%A2%84%E6%9C%9F%E7%BB%93%E6%9E%9C%EF%BC%9A%0A">写问题报告邮件</a>
+            <a class="button primary" lang="zh-Hant" href="mailto:canyuanye@gmail.com?subject=%5BSilNest%20Bug%20Report%5D&amp;body=App%20%E7%89%88%E6%9C%AC%E5%92%8C%E5%BB%BA%E7%BD%AE%E7%89%88%E6%9C%AC%EF%BC%88%E8%A8%AD%E5%AE%9A%20%E2%80%BA%20%E6%94%AF%E6%8F%B4%E8%88%87%E9%97%9C%E6%96%BC%20%E2%80%BA%20%E7%89%88%E6%9C%AC%EF%BC%89%EF%BC%9A%0AiOS%20%E7%89%88%E6%9C%AC%EF%BC%9A%0A%E8%A3%9D%E7%BD%AE%E5%9E%8B%E8%99%9F%EF%BC%9A%0AApp%20Store%20%E5%9C%8B%E5%AE%B6%E6%88%96%E5%9C%B0%E5%8D%80%EF%BC%9A%0A%E7%99%BC%E7%94%9F%E4%BA%86%E4%BB%80%E9%BA%BC%EF%BC%9A%0A%E9%87%8D%E7%8F%BE%E6%AD%A5%E9%A9%9F%EF%BC%9A%0A%E9%A0%90%E6%9C%9F%E7%B5%90%E6%9E%9C%EF%BC%9A%0A">撰寫問題回報郵件</a>
+            <a class="button primary" lang="en" href="mailto:canyuanye@gmail.com?subject=%5BSilNest%20Bug%20Report%5D&amp;body=App%20version%20and%20build%20%28Settings%20%E2%80%BA%20Support%20%26%20About%20%E2%80%BA%20Version%29%3A%0AiOS%20version%3A%0ADevice%20model%3A%0AApp%20Store%20country%20or%20region%3A%0AWhat%20happened%3A%0ASteps%20to%20reproduce%3A%0AExpected%20result%3A%0A">Write a bug report</a>
+          </div>
+        </article>
+        <article class="card contact-card">
+          <h2><span lang="zh-Hans">提出功能建议</span><span lang="zh-Hant">提出功能建議</span><span lang="en">Suggest a feature</span></h2>
+          <p lang="zh-Hans">说说你想解决的问题、使用场景和理想的操作方式，方便评估这个建议。</p>
+          <p lang="zh-Hant">說說你想解決的問題、使用情境和理想的操作方式，方便評估這個建議。</p>
+          <p lang="en">Describe the problem you want solved, when you’d use it and how you’d like it to work, so the idea can be weighed properly.</p>
+          <div class="actions">
+            <a class="button" lang="zh-Hans" href="mailto:canyuanye@gmail.com?subject=%5BSilNest%20Feature%20Request%5D&amp;body=%E6%83%B3%E8%A6%81%E7%9A%84%E5%8A%9F%E8%83%BD%EF%BC%9A%0A%E5%AE%83%E8%83%BD%E8%A7%A3%E5%86%B3%E4%BB%80%E4%B9%88%E9%97%AE%E9%A2%98%EF%BC%9A%0A%E4%BD%A0%E5%B8%8C%E6%9C%9B%E6%80%8E%E4%B9%88%E4%BD%BF%E7%94%A8%EF%BC%9A%0A">写功能建议邮件</a>
+            <a class="button" lang="zh-Hant" href="mailto:canyuanye@gmail.com?subject=%5BSilNest%20Feature%20Request%5D&amp;body=%E6%83%B3%E8%A6%81%E7%9A%84%E5%8A%9F%E8%83%BD%EF%BC%9A%0A%E5%AE%83%E8%83%BD%E8%A7%A3%E6%B1%BA%E4%BB%80%E9%BA%BC%E5%95%8F%E9%A1%8C%EF%BC%9A%0A%E4%BD%A0%E5%B8%8C%E6%9C%9B%E6%80%8E%E9%BA%BC%E4%BD%BF%E7%94%A8%EF%BC%9A%0A">撰寫功能建議郵件</a>
+            <a class="button" lang="en" href="mailto:canyuanye@gmail.com?subject=%5BSilNest%20Feature%20Request%5D&amp;body=Feature%20idea%3A%0AWhy%20it%20would%20help%3A%0AHow%20you%27d%20use%20it%3A%0A">Write a feature request</a>
+          </div>
+        </article>
+      </div>
     </section>
 
-    <section class="site-shell section" aria-labelledby="before-email-title">
-      <div class="section-heading">
-        <h2 id="before-email-title"><span class="lang-zh">发送问题报告前</span><span class="lang-en">Before Sending a Bug Report</span></h2>
-        <p class="lang-zh block">以下信息通常能显著提高问题定位效率。</p>
-        <p class="lang-en block">The following details usually make troubleshooting much faster.</p>
-      </div>
-
-      <div class="info-card" style="padding: 24px;">
-        <ul class="support-checklist lang-zh block">
-          <li>应用版本和构建版本；</li>
-          <li>iOS 版本与设备型号；</li>
-          <li>问题发生前执行的操作；</li>
-          <li>是否能够稳定复现；</li>
-          <li>预期结果与实际结果；</li>
+    <section class="site-shell section" aria-labelledby="before-title">
+      <div class="card policy-section">
+        <h2 id="before-title"><span lang="zh-Hans">发送问题报告前</span><span lang="zh-Hant">寄出問題回報前</span><span lang="en">Before you send a bug report</span></h2>
+        <p lang="zh-Hans">写上下面这些信息，通常能快很多找到原因：</p>
+        <p lang="zh-Hant">寫上下面這些資訊，通常能快很多找到原因：</p>
+        <p lang="en">These details usually make the cause much faster to find:</p>
+        <ul class="checklist" lang="zh-Hans">
+          <li>App 版本和构建号（设置 › 支持与关于 › 版本，例如 1.5 (31)）；</li>
+          <li>iOS 版本和设备型号；</li>
+          <li>App Store 所在的国家或地区；</li>
+          <li>问题发生前做了哪些操作；</li>
+          <li>能不能稳定复现；</li>
+          <li>预期结果和实际结果；</li>
           <li>不包含音乐内容或敏感信息的截图。</li>
         </ul>
-
-        <ul class="support-checklist lang-en block">
-          <li>App version and build number;</li>
-          <li>iOS version and device model;</li>
-          <li>actions performed before the issue occurred;</li>
-          <li>whether the issue is consistently reproducible;</li>
-          <li>expected and actual behavior; and</li>
-          <li>screenshots that do not reveal music content or sensitive information.</li>
+        <ul class="checklist" lang="zh-Hant">
+          <li>App 版本和建置版本（設定 › 支援與關於 › 版本，例如 1.5 (31)）；</li>
+          <li>iOS 版本和裝置型號；</li>
+          <li>App Store 所在的國家或地區；</li>
+          <li>問題發生前做了哪些操作；</li>
+          <li>能不能穩定重現；</li>
+          <li>預期結果和實際結果；</li>
+          <li>不包含音樂內容或敏感資訊的截圖。</li>
         </ul>
-
-        <div class="note lang-zh block">请不要发送音乐文件、歌词文件、账户密码、身份证件或其他不必要的敏感内容。</div>
-        <div class="note lang-en block">Do not send music files, lyric files, account passwords, identity documents, or other unnecessary sensitive content.</div>
+        <ul class="checklist" lang="en">
+          <li>App version and build (Settings › Support &amp; About › Version, for example 1.5 (31));</li>
+          <li>iOS version and device model;</li>
+          <li>your App Store country or region;</li>
+          <li>what you did before the problem happened;</li>
+          <li>whether it happens every time;</li>
+          <li>what you expected and what actually happened; and</li>
+          <li>screenshots that don’t show music content or sensitive information.</li>
+        </ul>
+        <p class="note" lang="zh-Hans">请不要发送音乐文件、歌词文件、账户密码、身份证件或其他不必要的敏感内容。</p>
+        <p class="note" lang="zh-Hant">請不要傳送音樂檔案、歌詞檔案、帳號密碼、身分證件或其他不必要的敏感內容。</p>
+        <p class="note" lang="en">Please don’t send music files, lyric files, account passwords, identity documents or other unnecessary sensitive content.</p>
       </div>
     </section>
 
-    <section class="site-shell section" aria-labelledby="faq-title">
-      <div class="section-heading">
-        <h2 id="faq-title"><span class="lang-zh">常见问题</span><span class="lang-en">Frequently Asked Questions</span></h2>
+    <section class="site-shell section" id="faq" aria-labelledby="faq-title">
+      <div class="section-head">
+        <div class="kicker"><span lang="zh-Hans">常见问题</span><span lang="zh-Hant">常見問題</span><span lang="en">FAQ</span></div>
+        <h2 id="faq-title"><span lang="zh-Hans">常见问题</span><span lang="zh-Hant">常見問題</span><span lang="en">Frequently asked questions</span></h2>
       </div>
 
-      <div class="faq-list">
-        <details class="faq-item">
-          <summary><span class="lang-zh">为什么某个音乐文件无法导入或播放？</span><span class="lang-en">Why can't a music file be imported or played?</span></summary>
-          <div class="faq-answer">
-            <p class="lang-zh block">请确认文件可由 iOS 文件系统访问、文件没有损坏，并且不是受数字版权保护而禁止第三方播放的内容。尝试从系统“文件”应用重新选择该文件。若问题持续，请在报告中注明文件扩展名、文件来源和错误表现，但不要附加音乐文件本身。</p>
-            <p class="lang-en block">Confirm that the file is accessible through the iOS file system, is not corrupted, and is not protected in a way that prevents third-party playback. Try selecting it again from the Files app. If the issue continues, include the file extension, source, and observed behavior—but do not attach the audio file itself.</p>
-          </div>
-        </details>
+      <div class="faq-group">
+        <h3><span lang="zh-Hans">导入与播放</span><span lang="zh-Hant">匯入與播放</span><span lang="en">ADDING MUSIC &amp; PLAYBACK</span></h3>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary><span lang="zh-Hans">怎么把歌放进声藏阁？</span><span lang="zh-Hant">怎麼把歌放進聲藏閣？</span><span lang="en">How do I add songs to SilNest?</span></summary>
+            <div class="faq-answer" lang="zh-Hans">
+              <ul>
+                <li><strong>用声藏阁打开：</strong>在“文件”App、聊天软件或浏览器里点一首歌，分享或用其他应用打开时选择声藏阁，歌会复制到声藏阁的文件夹并加入曲库。</li>
+                <li><strong>用“文件”App：</strong>存进“我的 iPhone / 我的 iPad › 声藏阁”。隔空投送或其他 App 收到的音乐，选择“存储到文件”放进这里即可。</li>
+                <li><strong>用电脑：</strong>连接设备，在 Mac 的“访达”（Windows 用 iTunes 或 Apple Devices）中选择你的设备 → 文件 → 声藏阁，把音乐拖进去。</li>
+              </ul>
+              <p>后两种放好之后：点播放页右上角的列表按钮（或从屏幕左右边缘向内滑）打开播放列表，再点右上角的“+”（管理曲库），选“重新扫描曲库”。</p>
+            </div>
+            <div class="faq-answer" lang="zh-Hant">
+              <ul>
+                <li><strong>用聲藏閣開啟：</strong>在「檔案」App、聊天軟體或瀏覽器裡點一首歌，分享或用其他 App 開啟時選擇聲藏閣，歌會複製到聲藏閣的資料夾並加入曲庫。</li>
+                <li><strong>用「檔案」App：</strong>存進「我的 iPhone / 我的 iPad › 聲藏閣」。AirDrop 或其他 App 收到的音樂，選擇「儲存到檔案」放進這裡即可。</li>
+                <li><strong>用電腦：</strong>連接裝置，在 Mac 的「Finder」（Windows 用 iTunes 或「Apple 裝置」）中選擇你的裝置 → 檔案 → 聲藏閣，把音樂拖進去。</li>
+              </ul>
+              <p>後兩種放好之後：點播放頁右上角的列表按鈕（或從螢幕左右邊緣向內滑）開啟播放列表，再點右上角的「+」（管理曲庫），選「重新掃描曲庫」。</p>
+            </div>
+            <div class="faq-answer" lang="en">
+              <ul>
+                <li><strong>Open with SilNest:</strong> tap a song in the Files app, a chat app or a browser, then choose SilNest when you share it or open it in another app. The song is copied into SilNest’s folder and added to your library.</li>
+                <li><strong>With the Files app:</strong> save music to On My iPhone / On My iPad › SilNest. For music received by AirDrop or in other apps, choose “Save to Files” and put it there.</li>
+                <li><strong>With a computer:</strong> connect your device, select it in Finder on a Mac (iTunes or Apple Devices on Windows), open Files › SilNest and drag your music in.</li>
+              </ul>
+              <p>After the last two: tap the list button at the top right of the player (or swipe in from the left or right edge) to open the playlist, tap “+” (Manage Library) at the top right, then choose “Rescan Library”.</p>
+            </div>
+          </details>
 
-        <details class="faq-item">
-          <summary><span class="lang-zh">为什么歌曲名称、歌手、专辑或封面显示不完整？</span><span class="lang-en">Why are title, artist, album, or artwork missing?</span></summary>
-          <div class="faq-answer">
-            <p class="lang-zh block">声藏不会联网补全音乐信息。显示结果取决于文件中已有的嵌入式元数据和本地关联内容。可先使用可信的本地元数据工具检查音频文件是否包含完整信息，再重新导入。</p>
-            <p class="lang-en block">SilNest does not fetch music information online. Displayed information depends on metadata embedded in the file and locally associated content. You can inspect or update the file with a trusted local metadata tool before importing it again.</p>
-          </div>
-        </details>
+          <details class="faq-item">
+            <summary><span lang="zh-Hans">支持哪些格式？为什么某首歌导入不了或不能播放？</span><span lang="zh-Hant">支援哪些格式？為什麼某首歌無法匯入或播放？</span><span lang="en">Which formats are supported? Why won’t a song import or play?</span></summary>
+            <div class="faq-answer" lang="zh-Hans"><p>支持 MP3、M4A、AAC、FLAC、WAV、AIFF 等常见格式。请确认文件没有损坏，也没有受数字版权保护（DRM）而不允许其他 App 播放。如果问题一直存在，请在问题报告里写上文件扩展名、来源和现象，但不要附上音乐文件本身。</p></div>
+            <div class="faq-answer" lang="zh-Hant"><p>支援 MP3、M4A、AAC、FLAC、WAV、AIFF 等常見格式。請確認檔案沒有損壞，也沒有受數位版權保護（DRM）而不允許其他 App 播放。如果問題持續發生，請在問題回報裡寫上副檔名、來源和現象，但不要附上音樂檔案本身。</p></div>
+            <div class="faq-answer" lang="en"><p>MP3, M4A, AAC, FLAC, WAV, AIFF and other common formats are supported. Check that the file isn’t damaged and isn’t protected by DRM in a way that stops other apps from playing it. If the problem continues, include the file extension, where the file came from and what happens in your report — but don’t attach the audio file itself.</p></div>
+          </details>
 
-        <details class="faq-item">
-          <summary><span class="lang-zh">为什么锁屏或控制中心没有显示正确的播放信息？</span><span class="lang-en">Why is playback information missing from the Lock Screen or Control Center?</span></summary>
-          <div class="faq-answer">
-            <p class="lang-zh block">先确认歌曲正在声藏中播放，并尝试暂停后继续播放。若系统刚刚切换过音频输出设备，播放信息可能需要短暂时间更新。重新启动应用或设备也可能恢复系统媒体界面状态。</p>
-            <p class="lang-en block">Confirm that a track is actively playing in SilNest, then pause and resume playback. The system media interface may take a moment to update after switching audio outputs. Restarting the App or device may also restore the system playback display.</p>
-          </div>
-        </details>
+          <details class="faq-item">
+            <summary><span lang="zh-Hans">为什么歌名、歌手、专辑或封面显示不完整？</span><span lang="zh-Hant">為什麼歌名、歌手、專輯或封面顯示不完整？</span><span lang="en">Why are the title, artist, album or cover missing?</span></summary>
+            <div class="faq-answer" lang="zh-Hans"><p>声藏阁不会联网补全音乐信息，显示的是文件里自带的信息。可以先用可信的本地工具修改文件信息，再在“管理曲库”里选“重新读取歌曲信息”。也可以长按封面，用相册里的图片换封面。</p></div>
+            <div class="faq-answer" lang="zh-Hant"><p>聲藏閣不會連網補齊音樂資訊，顯示的是檔案內建的資訊。可以先用可信的本機工具修改檔案資訊，再在「管理曲庫」裡選「重新讀取歌曲資訊」。也可以按住封面，用相簿裡的圖片換封面。</p></div>
+            <div class="faq-answer" lang="en"><p>SilNest doesn’t look up music information online; it shows what’s embedded in the file. You can fix the file’s information with a trusted tool on your computer, then choose “Re-read Song Info” in Manage Library. You can also touch and hold the artwork to use a photo as the cover.</p></div>
+          </details>
 
-        <details class="faq-item">
-          <summary><span class="lang-zh">应用进入后台后为什么停止播放？</span><span class="lang-en">Why does playback stop in the background?</span></summary>
-          <div class="faq-answer">
-            <p class="lang-zh block">声藏使用 iOS 后台音频能力。请确认没有从多任务界面强制关闭应用，并检查是否有其他应用取得音频控制权。系统重启、音频路由变化或文件不可访问也可能中断播放。若问题可复现，请提交设备、系统和操作步骤。</p>
-            <p class="lang-en block">SilNest uses the iOS background-audio capability. Confirm that the App was not force-quit and that another app did not take control of audio playback. System restarts, audio-route changes, or unavailable files may also interrupt playback. Submit device, system, and reproduction details if the issue is repeatable.</p>
-          </div>
-        </details>
+          <details class="faq-item">
+            <summary><span lang="zh-Hans">怎么删除歌曲？</span><span lang="zh-Hant">怎麼刪除歌曲？</span><span lang="en">How do I delete songs?</span></summary>
+            <div class="faq-answer" lang="zh-Hans"><p>在播放列表上方，打开“浏览模式”右边的开关进入“删除模式”，再选要删除的歌。“从曲库移除”会保留文件，之后重新扫描曲库可以恢复；“从设备删除文件”会彻底删除文件，重新扫描也不会恢复。</p></div>
+            <div class="faq-answer" lang="zh-Hant"><p>在播放列表上方，打開「瀏覽模式」右邊的開關進入「刪除模式」，再選要刪除的歌。「從曲庫移除」會保留檔案，之後重新掃描曲庫可以恢復；「從裝置刪除檔案」會徹底刪除檔案，重新掃描也不會恢復。</p></div>
+            <div class="faq-answer" lang="en"><p>At the top of the playlist, turn on the switch next to Browse Mode to enter Delete Mode, then choose the songs to delete. “Remove from Library” keeps the file, and a later rescan brings it back; “Delete File from Device” erases the file permanently, and a rescan won’t restore it.</p></div>
+          </details>
 
-        <details class="faq-item">
-          <summary><span class="lang-zh">本地音频转写为什么很慢或不准确？</span><span class="lang-en">Why is local transcription slow or inaccurate?</span></summary>
-          <div class="faq-answer">
-            <p class="lang-zh block">转写在设备上运行，速度会受到设备性能、音频时长、模型和可用资源影响。准确度还会受到语言、混响、伴奏、人声清晰度和背景声音影响。较长的处理过程可能增加耗电或使设备温度升高。</p>
-            <p class="lang-en block">Transcription runs on the device, so speed depends on device performance, audio duration, the model, and available resources. Accuracy is affected by language, reverberation, instrumentation, vocal clarity, and background sound. Longer processing may increase battery use or device temperature.</p>
-          </div>
-        </details>
+          <details class="faq-item">
+            <summary><span lang="zh-Hans">为什么 App 进入后台后停止播放？</span><span lang="zh-Hant">為什麼 App 進入背景後停止播放？</span><span lang="en">Why does playback stop in the background?</span></summary>
+            <div class="faq-answer" lang="zh-Hans"><p>声藏阁使用 iOS 的后台音频功能。请确认没有在多任务界面里把它划掉，也没有别的 App 接管音频。系统重启、切换音频输出或文件无法访问也可能中断播放。如果能稳定复现，请在问题报告里写上设备、系统和操作步骤。</p></div>
+            <div class="faq-answer" lang="zh-Hant"><p>聲藏閣使用 iOS 的背景音訊功能。請確認沒有在多工處理畫面裡把它滑掉，也沒有別的 App 接管音訊。系統重新開機、切換音訊輸出或檔案無法存取也可能中斷播放。如果能穩定重現，請在問題回報裡寫上裝置、系統和操作步驟。</p></div>
+            <div class="faq-answer" lang="en"><p>SilNest uses the iOS background-audio capability. Make sure you didn’t swipe it away in the app switcher and that another app didn’t take over audio. Restarting the device, switching audio outputs or a file becoming unavailable can also interrupt playback. If it happens every time, include your device, iOS version and steps in a report.</p></div>
+          </details>
 
-        <details class="faq-item">
-          <summary><span class="lang-zh">声藏会上传我的音乐、歌词或转写结果吗？</span><span class="lang-en">Does SilNest upload my music, lyrics, or transcription results?</span></summary>
-          <div class="faq-answer">
-            <p class="lang-zh block">不会。按照当前版本的设计，音乐、封面、歌词与转写结果均在设备本地处理和保存。详情请阅读隐私政策。</p>
-            <p class="lang-en block">No. In the current version, music, artwork, lyrics, and transcription results are processed and stored locally on the device. See the Privacy Policy for details.</p>
-          </div>
-        </details>
+          <details class="faq-item">
+            <summary><span lang="zh-Hans">为什么锁定屏幕或控制中心的播放信息不对？</span><span lang="zh-Hant">為什麼鎖定畫面或控制中心的播放資訊不對？</span><span lang="en">Why is the Lock Screen or Control Center showing the wrong song?</span></summary>
+            <div class="faq-answer" lang="zh-Hans"><p>先确认歌曲正在声藏阁里播放，然后暂停再继续播放。刚切换过音频输出设备时，系统的播放信息可能要过一会儿才更新。重新打开 App 或重启设备通常也能恢复。</p></div>
+            <div class="faq-answer" lang="zh-Hant"><p>先確認歌曲正在聲藏閣裡播放，然後暫停再繼續播放。剛切換過音訊輸出裝置時，系統的播放資訊可能要過一會兒才更新。重新開啟 App 或重新啟動裝置通常也能恢復。</p></div>
+            <div class="faq-answer" lang="en"><p>Make sure a song is playing in SilNest, then pause and resume. Right after you switch audio outputs, the system may take a moment to update. Reopening the app or restarting the device usually fixes it too.</p></div>
+          </details>
+        </div>
+      </div>
 
-        <details class="faq-item">
-          <summary><span class="lang-zh">如何删除导入的音乐和转写内容？</span><span class="lang-en">How do I delete imported music and transcription content?</span></summary>
-          <div class="faq-answer">
-            <p class="lang-zh block">使用应用内提供的删除或资料库管理功能移除相关内容。卸载应用通常会删除其私有应用容器中的本地数据；设备备份或迁移可能由 iOS 和用户设置单独管理。</p>
-            <p class="lang-en block">Use the App's delete or library-management controls to remove the relevant content. Uninstalling the App normally removes data from its private app container; device backups or migrations may be managed separately by iOS and the user's settings.</p>
-          </div>
-        </details>
+      <div class="faq-group">
+        <h3><span lang="zh-Hans">歌词、AI 与翻译</span><span lang="zh-Hant">歌詞、AI 與翻譯</span><span lang="en">LYRICS, AI &amp; TRANSLATION</span></h3>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary><span lang="zh-Hans">怎么用 AI 识别歌词？</span><span lang="zh-Hant">怎麼用 AI 辨識歌詞？</span><span lang="en">How do I get lyrics with AI?</span></summary>
+            <div class="faq-answer" lang="zh-Hans">
+              <p>打开歌词，点“本地 AI 识别歌词”。第一次需要下载识别模型（初级 / 中级 / 顶级），语言自动判断。识别在本机完成，歌曲不会上传。</p>
+              <p>歌曲已经有歌词、只是不能逐字高亮时，选“保留原歌词，只对齐时间”：文字不变，只加上逐字时间。两种方式都会先把当前歌词备份为 .bak 文件。</p>
+            </div>
+            <div class="faq-answer" lang="zh-Hant">
+              <p>開啟歌詞，點「本機 AI 辨識歌詞」。第一次需要下載辨識模型（初級 / 中級 / 頂級），語言自動判斷。辨識在本機完成，歌曲不會上傳。</p>
+              <p>歌曲已經有歌詞、只是不能逐字高亮時，選「保留原歌詞，只對齊時間」：文字不變，只加上逐字時間。兩種方式都會先把目前的歌詞備份為 .bak 檔案。</p>
+            </div>
+            <div class="faq-answer" lang="en">
+              <p>Open the lyrics and tap “Transcribe Lyrics On-Device”. The first time, download a recognition model (Basic, Standard or Top); the language is detected automatically. Recognition runs on your device and your songs are never uploaded.</p>
+              <p>If a song already has lyrics that just can’t highlight word by word, choose “Keep Lyrics, Align Timing Only”: the words stay the same and only word-by-word timing is added. Either way, the current lyrics are first backed up as a .bak file.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary><span lang="zh-Hans">选哪个识别档位？</span><span lang="zh-Hant">選哪個辨識檔位？</span><span lang="en">Which recognition level should I choose?</span></summary>
+            <div class="faq-answer" lang="zh-Hans">
+              <ul>
+                <li><strong>初级</strong>：约 823 MB，推荐内存 3 GB 及以上的设备；</li>
+                <li><strong>中级</strong>：约 1.08 GB，推荐内存 4 GB 及以上；</li>
+                <li><strong>顶级</strong>：与中级同一个模型，同时比较 5 条候选结果，错误最少，只慢一点，推荐内存 6 GB 及以上。</li>
+              </ul>
+              <p>模型可以在“设置 › AI 歌词 › 识别模型”里下载、切换或删除。</p>
+            </div>
+            <div class="faq-answer" lang="zh-Hant">
+              <ul>
+                <li><strong>初級</strong>：約 823 MB，建議記憶體 3 GB 以上的裝置；</li>
+                <li><strong>中級</strong>：約 1.08 GB，建議記憶體 4 GB 以上；</li>
+                <li><strong>頂級</strong>：與中級同一個模型，同時比較 5 條候選結果，錯誤最少，只慢一點，建議記憶體 6 GB 以上。</li>
+              </ul>
+              <p>模型可以在「設定 › AI 歌詞 › 辨識模型」裡下載、切換或刪除。</p>
+            </div>
+            <div class="faq-answer" lang="en">
+              <ul>
+                <li><strong>Basic</strong>: about 823 MB, recommended for devices with 3 GB of memory or more;</li>
+                <li><strong>Standard</strong>: about 1.08 GB, recommended for 4 GB or more;</li>
+                <li><strong>Top</strong>: the same model as Standard, comparing 5 candidates at once — the fewest errors and only slightly slower; recommended for 6 GB or more.</li>
+              </ul>
+              <p>You can download, switch or delete models in Settings › AI Lyrics › Recognition Model.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary><span lang="zh-Hans">识别很慢或不准确怎么办？</span><span lang="zh-Hant">辨識很慢或不準確怎麼辦？</span><span lang="en">Recognition is slow or inaccurate. What can I do?</span></summary>
+            <div class="faq-answer" lang="zh-Hans"><p>识别在设备上运行，速度取决于设备性能、歌曲长度和所选档位；准确度还受语言、混响、伴奏和人声清晰度影响。可以试试更高的档位，或在“设置 › AI 歌词 › 识别自测”里用本来就带歌词的歌，测一测本机识别得准不准。识别时间较长时可能更耗电、设备会发热。</p></div>
+            <div class="faq-answer" lang="zh-Hant"><p>辨識在裝置上執行，速度取決於裝置效能、歌曲長度和所選檔位；準確度還受語言、殘響、伴奏和人聲清晰度影響。可以試試更高的檔位，或在「設定 › AI 歌詞 › 辨識自測」裡用本來就有歌詞的歌，測一測本機辨識得準不準。辨識時間較長時可能比較耗電、裝置會發熱。</p></div>
+            <div class="faq-answer" lang="en"><p>Recognition runs on your device, so its speed depends on the device, the song’s length and the level you chose; accuracy also depends on the language, reverb, accompaniment and how clear the vocals are. Try a higher level, or use Settings › AI Lyrics › Recognition Self-Test to check accuracy on songs that already have lyrics. Long runs can use more battery and warm up the device.</p></div>
+          </details>
+
+          <details class="faq-item">
+            <summary><span lang="zh-Hans">模型下载失败或很慢？</span><span lang="zh-Hant">模型下載失敗或很慢？</span><span lang="en">The model download fails or is slow.</span></summary>
+            <div class="faq-answer" lang="zh-Hans"><p>识别模型从 Hugging Face、魔搭社区或 hf-mirror.com 下载，下载后会核对文件是否完整。请确认网络连接正常、设备有足够的剩余空间（初级约 823 MB，中级和顶级约 1.08 GB），再试一次。下载只在第一次使用时需要，之后识别全部离线完成。</p></div>
+            <div class="faq-answer" lang="zh-Hant"><p>辨識模型從 Hugging Face、魔搭社區或 hf-mirror.com 下載，下載後會核對檔案是否完整。請確認網路連線正常、裝置有足夠的可用空間（初級約 823 MB，中級和頂級約 1.08 GB），再試一次。只有第一次使用時需要下載，之後辨識全部離線完成。</p></div>
+            <div class="faq-answer" lang="en"><p>Recognition models download from Hugging Face, ModelScope or hf-mirror.com and are checked for integrity afterwards. Make sure you’re online and have enough free space (about 823 MB for Basic, about 1.08 GB for Standard and Top), then try again. The download is needed only once; recognition works fully offline after that.</p></div>
+          </details>
+
+          <details class="faq-item">
+            <summary><span lang="zh-Hans">歌词存在哪里？能导入自己的歌词吗？</span><span lang="zh-Hant">歌詞存在哪裡？能匯入自己的歌詞嗎？</span><span lang="en">Where are lyrics saved? Can I import my own?</span></summary>
+            <div class="faq-answer" lang="zh-Hans">
+              <p>歌词存成歌旁边同名的 .lrc 文件，在“声藏阁”文件夹里能看到；原来有歌词文件时先另存为 .bak。</p>
+              <p>导入歌词：在“管理曲库”里选“导入歌词文件”，可以一次选几个 .lrc 或 .txt，按文件名对应歌曲；也可以在曲库里长按一首歌，选“导入歌词文件”。聊天软件或浏览器里收到的 .lrc，也可以直接用声藏阁打开。</p>
+            </div>
+            <div class="faq-answer" lang="zh-Hant">
+              <p>歌詞存成歌旁邊同名的 .lrc 檔案，在「聲藏閣」資料夾裡看得到；原來有歌詞檔案時先另存為 .bak。</p>
+              <p>匯入歌詞：在「管理曲庫」裡選「匯入歌詞檔案」，可以一次選幾個 .lrc 或 .txt，依檔名對應歌曲；也可以在曲庫裡按住一首歌，選「匯入歌詞檔案」。聊天軟體或瀏覽器裡收到的 .lrc，也可以直接用聲藏閣開啟。</p>
+            </div>
+            <div class="faq-answer" lang="en">
+              <p>Lyrics are saved as a .lrc file with the song’s name, next to the song in the SilNest folder. Existing lyrics are first saved as a .bak file.</p>
+              <p>To import lyrics, choose “Import Lyrics Files” in Manage Library — you can pick several .lrc or .txt files at once, matched to songs by file name — or touch and hold a song in the library and choose “Import Lyrics File”. A .lrc file you receive in a chat app or browser can also be opened with SilNest directly.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary><span lang="zh-Hans">怎么显示罗马音和翻译？</span><span lang="zh-Hant">怎麼顯示羅馬拼音和翻譯？</span><span lang="en">How do I show romanization and translation?</span></summary>
+            <div class="faq-answer" lang="zh-Hans">
+              <p>在“设置 › 歌词 › 歌词下方显示”里选“原文 + 罗马音”“原文 + 翻译”或“原文 + 罗马音 + 翻译”，在“翻译成”里选目标语言；中文歌可以打开“中文歌显示拼音”。</p>
+              <p>歌词翻译用的是 Apple 系统翻译，需要 iOS 18 或更高版本，第一次使用某种语言时 iOS 会请你下载。歌词文件自带的翻译，在所有系统上都照常显示。</p>
+            </div>
+            <div class="faq-answer" lang="zh-Hant">
+              <p>在「設定 › 歌詞 › 歌詞下方顯示」裡選「原文 + 羅馬音」「原文 + 翻譯」或「原文 + 羅馬音 + 翻譯」，在「翻譯成」裡選目標語言；中文歌可以打開「中文歌顯示拼音」。</p>
+              <p>歌詞翻譯用的是 Apple 系統翻譯，需要 iOS 18 或更新版本，第一次使用某種語言時 iOS 會請你下載。歌詞檔案自帶的翻譯，在所有系統上都照常顯示。</p>
+            </div>
+            <div class="faq-answer" lang="en">
+              <p>In Settings › Lyrics › Below Each Line, choose “Lyrics + Romanization”, “Lyrics + Translation” or “Lyrics + Romanization + Translation”, and pick a language in Translate To. For Chinese songs you can turn on Show Pinyin for Chinese Songs.</p>
+              <p>Lyric translation uses Apple’s built-in translation and needs iOS 18 or later; the first time you use a language, iOS asks you to download it. Translations included in lyric files are shown on every iOS version.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+
+      <div class="faq-group">
+        <h3><span lang="zh-Hans">隐私与数据</span><span lang="zh-Hant">隱私與資料</span><span lang="en">PRIVACY &amp; DATA</span></h3>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary><span lang="zh-Hans">声藏阁会上传我的音乐、歌词或识别结果吗？</span><span lang="zh-Hant">聲藏閣會上傳我的音樂、歌詞或辨識結果嗎？</span><span lang="en">Does SilNest upload my music, lyrics or recognition results?</span></summary>
+            <div class="faq-answer" lang="zh-Hans"><p>不会。音乐、封面、歌词、翻译和识别结果都在设备上处理和保存。联网只用于下载识别模型、中国大陆版本读取一份公开的配置文件，以及你主动使用的系统功能。详见<a href="../privacy/">隐私政策</a>。</p></div>
+            <div class="faq-answer" lang="zh-Hant"><p>不會。音樂、封面、歌詞、翻譯和辨識結果都在裝置上處理和保存。連網只用於下載辨識模型、中國大陸版本讀取一份公開的設定檔，以及你主動使用的系統功能。詳見<a href="../privacy/">隱私權政策</a>。</p></div>
+            <div class="faq-answer" lang="en"><p>No. Music, covers, lyrics, translations and recognition results are processed and stored on your device. The app goes online only to download the recognition model, to read a public configuration file (China mainland version only), and for system features you choose to use. See the <a href="../privacy/">Privacy Policy</a>.</p></div>
+          </details>
+
+          <details class="faq-item">
+            <summary><span lang="zh-Hans">为什么中国大陆版本要读取配置文件？</span><span lang="zh-Hant">為什麼中國大陸版本要讀取設定檔？</span><span lang="en">Why does the China mainland version read a configuration file?</span></summary>
+            <div class="faq-answer" lang="zh-Hans"><p>用来显示本地区的功能说明和模型下载地址。请求里只有 App 版本号；服务器按法律要求保存访问日志 190 天。中国大陆以外的版本不连接这台服务器。详见<a href="../privacy/#remote-config">隐私政策第 6 节</a>。</p></div>
+            <div class="faq-answer" lang="zh-Hant"><p>用來顯示該地區的功能說明和模型下載網址。請求裡只有 App 版本號；伺服器依法律要求保存存取記錄 190 天。中國大陸以外的版本不會連線到這台伺服器。詳見<a href="../privacy/#remote-config">隱私權政策第 6 節</a>。</p></div>
+            <div class="faq-answer" lang="en"><p>It provides the regional feature notice and model download addresses. Requests carry only the app version; the server keeps access logs for 190 days as the law requires. Versions outside China mainland don’t connect to this server. See <a href="../privacy/#remote-config">section 6 of the Privacy Policy</a>.</p></div>
+          </details>
+
+          <details class="faq-item">
+            <summary><span lang="zh-Hans">怎么删除我的数据？</span><span lang="zh-Hant">怎麼刪除我的資料？</span><span lang="en">How do I delete my data?</span></summary>
+            <div class="faq-answer" lang="zh-Hans"><p>歌曲在“删除模式”里删除；下载的模型在“设置 › AI 歌词 › 识别模型”里删除；卸载声藏阁会删除它在设备上的全部数据，包括“声藏阁”文件夹。设备备份由 iOS 和你的设置单独管理。</p></div>
+            <div class="faq-answer" lang="zh-Hant"><p>歌曲在「刪除模式」裡刪除；下載的模型在「設定 › AI 歌詞 › 辨識模型」裡刪除；刪除聲藏閣會刪除它在裝置上的全部資料，包括「聲藏閣」資料夾。裝置備份由 iOS 和你的設定另外管理。</p></div>
+            <div class="faq-answer" lang="en"><p>Delete songs in Delete Mode, and downloaded models in Settings › AI Lyrics › Recognition Model. Deleting SilNest removes all of its data on your device, including the SilNest folder. Device backups are managed separately by iOS and your settings.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="site-shell section" id="ios-versions" aria-labelledby="ios-versions-title">
+      <div class="section-head">
+        <div class="kicker"><span lang="zh-Hans">系统版本</span><span lang="zh-Hant">系統版本</span><span lang="en">iOS VERSIONS</span></div>
+        <h2 id="ios-versions-title"><span lang="zh-Hans">不同系统版本的差异</span><span lang="zh-Hant">不同系統版本的差異</span><span lang="en">Differences between iOS versions</span></h2>
+        <p lang="zh-Hans">声藏阁支持 iOS 15.0 及更高版本。大部分功能在所有支持的系统上都一样，只有下面几项需要较新的系统。App 里也能看：设置 › 支持与关于 › 不同系统版本的差异。</p>
+        <p lang="zh-Hant">聲藏閣支援 iOS 15.0 及更新版本。大部分功能在所有支援的系統上都一樣，只有下面幾項需要較新的系統。App 裡也看得到：設定 › 支援與關於 › 不同系統版本的差異。</p>
+        <p lang="en">SilNest supports iOS 15.0 and later. Most features work the same on every supported version; only the items below need a newer iOS. You can also find this in the app: Settings › Support &amp; About › Differences Between iOS Versions.</p>
+      </div>
+      <div class="card table-wrap">
+        <table class="os-table">
+          <thead>
+            <tr>
+              <th scope="col"><span lang="zh-Hans">功能</span><span lang="zh-Hant">功能</span><span lang="en">Feature</span></th>
+              <th scope="col"><span lang="zh-Hans">需要的系统</span><span lang="zh-Hant">需要的系統</span><span lang="en">Requires</span></th>
+              <th scope="col"><span lang="zh-Hans">在更早的系统上</span><span lang="zh-Hant">在更早的系統上</span><span lang="en">On earlier versions</span></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span lang="zh-Hans">播放、曲库、逐字歌词、AI 歌词、罗马音和拼音、封面</span><span lang="zh-Hant">播放、曲庫、逐字歌詞、AI 歌詞、羅馬拼音和拼音、封面</span><span lang="en">Playback, library, word-by-word lyrics, AI lyrics, romanization and pinyin, covers</span></td>
+              <td>iOS 15</td>
+              <td><span lang="zh-Hans">所有支持的系统上都一样。</span><span lang="zh-Hant">所有支援的系統上都一樣。</span><span lang="en">The same on every supported version.</span></td>
+            </tr>
+            <tr>
+              <td><span lang="zh-Hans">歌词翻译</span><span lang="zh-Hant">歌詞翻譯</span><span lang="en">Lyric Translation</span></td>
+              <td>iOS 18</td>
+              <td><span lang="zh-Hans">翻译用的是苹果系统翻译，更早的系统没有；歌词文件自带的翻译照常显示。</span><span lang="zh-Hant">翻譯用的是蘋果系統翻譯，更早的系統沒有；歌詞檔案自帶的翻譯照常顯示。</span><span lang="en">Translation uses Apple’s built-in translation, which earlier versions don’t have. Translations included in lyric files are still shown.</span></td>
+            </tr>
+            <tr>
+              <td><span lang="zh-Hans">亮屏后保持横屏</span><span lang="zh-Hant">亮螢幕後保持橫向</span><span lang="en">Stay in Landscape After Waking</span></td>
+              <td>iOS 16</td>
+              <td><span lang="zh-Hans">iOS 15 上亮屏后可能回到竖屏，转动一下手机即可。</span><span lang="zh-Hant">iOS 15 上亮螢幕後可能回到直向，轉動一下手機即可。</span><span lang="en">On iOS 15 the screen may return to portrait after waking. Just turn your iPhone.</span></td>
+            </tr>
+            <tr>
+              <td><span lang="zh-Hans">播放队列直接拖动排序</span><span lang="zh-Hant">播放佇列直接拖動排序</span><span lang="en">Drag to Reorder the Queue</span></td>
+              <td>iOS 16</td>
+              <td><span lang="zh-Hans">iOS 15 上要先点右上角的“排序”，再拖动。</span><span lang="zh-Hant">iOS 15 上要先點右上角的「排序」，再拖動。</span><span lang="en">On iOS 15, tap Reorder at the top right first, then drag.</span></td>
+            </tr>
+          </tbody>
+        </table>
       </div>
     </section>
 
     <section class="site-shell section">
-      <div class="privacy-banner">
+      <div class="callout">
         <div>
-          <h2><span class="lang-zh">仍然需要帮助？</span><span class="lang-en">Still need help?</span></h2>
-          <p class="lang-zh block">发送普通支持邮件，或查看隐私政策了解本地数据处理方式。</p>
-          <p class="lang-en block">Send a general support email or review the Privacy Policy for details about local data handling.</p>
-          <div class="hero-actions">
-            <a class="button primary" href="mailto:canyuanye@gmail.com?subject=%5BSilNest%20Support%5D">
-              <span class="lang-zh">发送支持邮件</span>
-              <span class="lang-en">Email Support</span>
-            </a>
-            <a class="button ghost" href="../privacy/">
-              <span class="lang-zh">查看隐私政策</span>
-              <span class="lang-en">Read Privacy Policy</span>
-            </a>
-          </div>
+          <h2><span lang="zh-Hans">仍然需要帮助？</span><span lang="zh-Hant">仍然需要協助？</span><span lang="en">Still need help?</span></h2>
+          <p lang="zh-Hans">发一封普通的支持邮件，或者看看隐私政策里怎么处理本地数据。</p>
+          <p lang="zh-Hant">寄一封一般的支援郵件，或者看看隱私權政策裡怎麼處理本機資料。</p>
+          <p lang="en">Send a general support email, or read how local data is handled in the Privacy Policy.</p>
         </div>
-        <div class="privacy-symbol" aria-hidden="true">?</div>
+        <div class="actions">
+          <a class="button primary" href="mailto:canyuanye@gmail.com?subject=%5BSilNest%20Support%5D"><span lang="zh-Hans">发送支持邮件</span><span lang="zh-Hant">寄送支援郵件</span><span lang="en">Email support</span></a>
+          <a class="button" href="../privacy/"><span lang="zh-Hans">查看隐私政策</span><span lang="zh-Hant">查看隱私權政策</span><span lang="en">Read the Privacy Policy</span></a>
+        </div>
       </div>
     </section>
   </main>
+
   <footer class="footer">
-  <div class="site-shell footer-inner">
-    <p>
-      © 2026 Canyuan Ye · 声藏 · SilNest<br>
-      <span class="lang-zh">面向 iOS 17.0 及更高版本。</span>
-      <span class="lang-en">Designed for iOS 17.0 and later.</span>
-    </p>
-
-    <a href="https://yecanyuan.com/">
-      <span class="lang-zh">返回作品集</span>
-      <span class="lang-en">Portfolio Home</span>
-    </a>
-
-    <nav class="footer-links" aria-label="Footer navigation">
-      <a href="../">
-        <span class="lang-zh">应用介绍</span>
-        <span class="lang-en">App</span>
-      </a>
-      <a href="../privacy/">
-        <span class="lang-zh">隐私政策</span>
-        <span class="lang-en">Privacy Policy</span>
-      </a>
-      <a href="./">
-        <span class="lang-zh">技术支持</span>
-        <span class="lang-en">Support</span>
-      </a>
-      <a href="mailto:canyuanye@gmail.com">canyuanye@gmail.com</a>
-    </nav>
-  </div>
-</footer>
-  <script src="../app-pages.js"></script>
+    <div class="site-shell footer-inner">
+      <div>
+        <p>© 2026 Canyuan Ye · <span lang="zh-Hans">声藏阁 SilNest</span><span lang="zh-Hant">聲藏閣 SilNest</span><span lang="en">SilNest</span><br>
+          <span lang="zh-Hans">支持 iOS 15.0 及更高版本。</span><span lang="zh-Hant">支援 iOS 15.0 及更新版本。</span><span lang="en">Requires iOS 15.0 or later.</span></p>
+        <p class="icp"><span lang="zh-Hans">声藏阁 App 备案号：</span><span lang="zh-Hant">聲藏閣 App 備案號：</span><span lang="en">App ICP filing (China mainland): </span><a lang="zh-CN" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">闽ICP备2026051545号-1A</a></p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="../"><span lang="zh-Hans">应用介绍</span><span lang="zh-Hant">應用介紹</span><span lang="en">App</span></a>
+        <a href="../privacy/"><span lang="zh-Hans">隐私政策</span><span lang="zh-Hant">隱私權政策</span><span lang="en">Privacy Policy</span></a>
+        <a href="./"><span lang="zh-Hans">技术支持</span><span lang="zh-Hant">技術支援</span><span lang="en">Support</span></a>
+        <a href="https://yecanyuan.com/"><span lang="zh-Hans">作品集</span><span lang="zh-Hant">作品集</span><span lang="en">Portfolio</span></a>
+        <a href="mailto:canyuanye@gmail.com">canyuanye@gmail.com</a>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>

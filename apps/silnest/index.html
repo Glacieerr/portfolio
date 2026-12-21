@@ -1,352 +1,378 @@
 <!doctype html>
-<html lang="zh-CN" data-site-lang="zh">
+<html lang="zh-Hans" data-site-lang="zh-Hans"
+  data-title-zh-hans="声藏阁 SilNest｜本地音乐播放器 · 逐字歌词与翻译"
+  data-title-zh-hant="聲藏閣 SilNest｜本機音樂播放器 · 逐字歌詞與翻譯"
+  data-title-en="SilNest · Offline Music Player with Word-by-Word Lyrics">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#07101d">
-  <meta name="description" content="声藏 · SilNest 是一款注重隐私的本地音乐播放器，支持用户导入音乐、本地资料库、后台播放与设备端音频转写。">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0c12">
+  <meta name="description" content="声藏阁（SilNest）是一款本地音乐播放器：大型曲库从容管理，完全离线播放；AI 在设备上识别歌词，逐字高亮，还能显示罗马音和翻译。不用注册，也不上传。">
+  <meta name="apple-itunes-app" content="app-id=6796483224">
   <link rel="canonical" href="https://yecanyuan.com/apps/silnest/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="声藏阁 SilNest">
+  <meta property="og:title" content="声藏阁 SilNest｜本地音乐播放器">
+  <meta property="og:description" content="你的歌，你的词，你的封面——都在你手里，也只在你手里。不用注册，也不上传。">
+  <meta property="og:url" content="https://yecanyuan.com/apps/silnest/">
+  <meta property="og:image" content="https://yecanyuan.com/apps/silnest/assets/icon-512.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/png" sizes="64x64" href="./assets/icon-64.png">
+  <link rel="apple-touch-icon" href="./assets/icon-180.png">
   <link rel="stylesheet" href="./app-pages.css">
-  <title>声藏 · SilNest｜本地音乐播放器</title>
+  <script src="./app-pages.js"></script>
+  <title>声藏阁 SilNest｜本地音乐播放器 · 逐字歌词与翻译</title>
 </head>
 <body>
-  <a class="skip-link" href="#main-content">
-  <span class="lang-zh">跳到主要内容</span>
-  <span class="lang-en">Skip to main content</span>
-</a>
+  <a class="skip-link" href="#main-content"><span lang="zh-Hans">跳到主要内容</span><span lang="zh-Hant">跳到主要內容</span><span lang="en">Skip to main content</span></a>
 
-<header class="site-header">
-  <div class="site-shell header-inner">
-    <a class="brand" href="./" aria-label="声藏 · SilNest">
-      <span class="brand-mark" aria-hidden="true">
-        <img src="./assets/app-icon.png" alt="">
-      </span>
-      <span class="brand-name">
-        <strong>声藏 · SilNest</strong>
-        <span>
-          <span class="lang-zh">本地音乐，私密聆听</span>
-          <span class="lang-en">Local music, private listening</span>
+  <header class="site-header">
+    <div class="site-shell header-inner">
+      <a class="brand" href="./">
+        <span class="brand-mark"><img src="./assets/icon-128.png" alt="" width="40" height="40"></span>
+        <span class="brand-name">
+          <strong><span lang="zh-Hans">声藏阁</span><span lang="zh-Hant">聲藏閣</span><span lang="en">SilNest</span></strong>
+          <small><span lang="zh-Hans">SilNest · 本地音乐播放器</span><span lang="zh-Hant">SilNest · 本機音樂播放器</span><span lang="en">Offline music player</span></small>
         </span>
-      </span>
-    </a>
+      </a>
 
-    <a href="https://yecanyuan.com/">
-      <span class="lang-zh">作品集</span>
-      <span class="lang-en">Portfolio</span>
-    </a>
-
-    <div class="header-actions">
-      <nav class="main-nav" aria-label="Primary navigation">
-        <a href="./" aria-current="page">
-          <span class="lang-zh">应用</span>
-          <span class="lang-en">App</span>
-        </a>
-        <a href="./privacy/" >
-          <span class="lang-zh">隐私政策</span>
-          <span class="lang-en">Privacy</span>
-        </a>
-        <a href="./support/" >
-          <span class="lang-zh">技术支持</span>
-          <span class="lang-en">Support</span>
-        </a>
-      </nav>
-
-      <div class="language-switcher" aria-label="Language">
-        <button type="button" data-language="zh" aria-pressed="true">中</button>
-        <button type="button" data-language="en" aria-pressed="false">EN</button>
+      <div class="header-actions">
+        <nav class="main-nav" id="main-nav" aria-label="SilNest">
+          <a href="./" aria-current="page"><span lang="zh-Hans">应用</span><span lang="zh-Hant">應用</span><span lang="en">App</span></a>
+          <a href="./privacy/"><span lang="zh-Hans">隐私政策</span><span lang="zh-Hant">隱私權政策</span><span lang="en">Privacy</span></a>
+          <a href="./support/"><span lang="zh-Hans">技术支持</span><span lang="zh-Hant">技術支援</span><span lang="en">Support</span></a>
+          <a class="ext" href="https://yecanyuan.com/"><span lang="zh-Hans">作品集</span><span lang="zh-Hant">作品集</span><span lang="en">Portfolio</span></a>
+        </nav>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-language="zh-Hans" aria-pressed="true" aria-label="简体中文">简</button>
+          <button type="button" data-language="zh-Hant" aria-pressed="false" aria-label="繁體中文">繁</button>
+          <button type="button" data-language="en" aria-pressed="false" aria-label="English">EN</button>
+        </div>
+        <button class="nav-toggle" type="button" data-nav-toggle aria-controls="main-nav" aria-expanded="false" aria-label="Menu"><span></span><span></span><span></span></button>
       </div>
-
-      <button
-        class="mobile-nav-toggle"
-        type="button"
-        data-nav-toggle
-        aria-label="Toggle navigation"
-        aria-expanded="false"
-      >
-        <span></span><span></span><span></span>
-      </button>
     </div>
-  </div>
-</header>
+  </header>
 
   <main id="main-content">
+
+    <!-- 首屏 -->
     <section class="site-shell hero">
       <div class="hero-copy">
-        <div class="eyebrow">
-          <span class="lang-zh">隐私优先的本地音乐播放器</span>
-          <span class="lang-en">Privacy-first local music player</span>
-        </div>
+        <div class="eyebrow"><span lang="zh-Hans">本地音乐播放器 · iPhone 与 iPad</span><span lang="zh-Hant">本機音樂播放器 · iPhone 與 iPad</span><span lang="en">Offline music player for iPhone &amp; iPad</span></div>
 
         <h1>
-          <span class="lang-zh">把音乐留在设备里，<span class="gradient-text">把聆听留给自己。</span></span>
-          <span class="lang-en">Keep music on your device. <span class="gradient-text">Keep listening personal.</span></span>
+          <span lang="zh-Hans"><span class="line"><span class="nb">你的歌，</span><span class="nb">你的词，</span><span class="nb">你的封面——</span></span><span class="line gradient-text"><span class="nb">都在你手里，</span><span class="nb">也只在你手里。</span></span></span>
+          <span lang="zh-Hant"><span class="line"><span class="nb">你的歌，</span><span class="nb">你的詞，</span><span class="nb">你的封面——</span></span><span class="line gradient-text"><span class="nb">都在你手裡，</span><span class="nb">也只在你手裡。</span></span></span>
+          <span lang="en"><span class="line">Your songs, your lyrics, your covers —</span><span class="line gradient-text">in your hands, and only in your hands.</span></span>
         </h1>
 
-        <p class="hero-lead lang-zh block">
-          声藏 · SilNest 面向个人本地音乐收藏而设计。主动导入音乐、整理资料库、
-          在锁屏与控制中心继续播放，并在设备端完成音频转写——不需要账户，不依赖云端音乐服务。
-        </p>
-        <p class="hero-lead lang-en block">
-          SilNest is designed for personal, local music collections. Import your own audio,
-          organize an offline library, continue playback from the Lock Screen and Control Center,
-          and run audio transcription on-device—without an account or cloud music service.
-        </p>
+        <p class="hero-lead" lang="zh-Hans">不用注册，也不上传：曲库、歌词和封面都保存在你自己的设备上。声藏阁专注本地音乐——大型曲库从容管理，完全离线播放；歌词可以在设备上用 AI 识别、对齐、编辑，还能显示罗马音和翻译。</p>
+        <p class="hero-lead" lang="zh-Hant">不用註冊，也不上傳：曲庫、歌詞和封面都保存在你自己的裝置上。聲藏閣專注本機音樂——大型曲庫從容管理，完全離線播放；歌詞可以在裝置上用 AI 辨識、對齊、編輯，還能顯示羅馬拼音和翻譯。</p>
+        <p class="hero-lead" lang="en">No account, no uploads: your library, lyrics and covers stay on your own device. SilNest is an offline player made for local music libraries — with lyrics you can recognize on device, align and edit, plus romanization and translation.</p>
 
-        <div class="hero-actions">
-          <a class="button primary" href="./support/">
-            <span class="lang-zh">获取技术支持</span>
-            <span class="lang-en">Get Support</span>
+        <div class="actions">
+          <a class="appstore-badge" href="https://apps.apple.com/app/id6796483224" target="_blank" rel="noopener">
+            <img lang="zh-Hans" src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/zh-cn?size=250x83" alt="在 App Store 下载" width="144" height="48">
+            <img lang="zh-Hant" src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/zh-tw?size=250x83" alt="在 App Store 下載" width="144" height="48">
+            <img lang="en" src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" width="144" height="48">
           </a>
-          <a class="button ghost" href="./privacy/">
-            <span class="lang-zh">查看隐私政策</span>
-            <span class="lang-en">Read Privacy Policy</span>
-          </a>
-          <a class="appstore-badge" href="https://apps.apple.com/app/id6796483224" rel="noopener" target="_blank">
-            <span class="lang-zh"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/zh-cn?size=250x83" alt="在 App Store 下载" height="48"></span>
-            <span class="lang-en"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" height="48"></span>
-          </a>
+          <a class="button" href="#whats-new"><span lang="zh-Hans">看看 1.5 新功能</span><span lang="zh-Hant">看看 1.5 新功能</span><span lang="en">What’s new in 1.5</span></a>
         </div>
 
-        <div class="hero-meta">
-          <span class="meta-chip">iOS 17.0+</span>
-          <span class="meta-chip">
-            <span class="lang-zh">免费使用</span>
-            <span class="lang-en">Free</span>
-          </span>
-          <span class="meta-chip">
-            <span class="lang-zh">无账户</span>
-            <span class="lang-en">No account</span>
-          </span>
-          <span class="meta-chip">
-            <span class="lang-zh">无广告与追踪</span>
-            <span class="lang-en">No ads or tracking</span>
-          </span>
+        <div class="chips">
+          <span class="chip teal">iOS 15.0+</span>
+          <span class="chip violet"><span lang="zh-Hans">免费</span><span lang="zh-Hant">免費</span><span lang="en">Free</span></span>
+          <span class="chip amber"><span lang="zh-Hans">不用注册</span><span lang="zh-Hant">不用註冊</span><span lang="en">No account</span></span>
+          <span class="chip"><span lang="zh-Hans">无广告、无追踪</span><span lang="zh-Hant">無廣告、無追蹤</span><span lang="en">No ads, no tracking</span></span>
+          <span class="chip"><span lang="zh-Hans">简体 · 繁體 · English</span><span lang="zh-Hant">简体 · 繁體 · English</span><span lang="en">English · 简体 · 繁體</span></span>
         </div>
       </div>
 
-      <div class="hero-art" aria-hidden="true">
-        <div class="orbit one"></div>
-        <div class="orbit two"></div>
-
-        <div class="app-card">
-          <div class="app-icon-large">
-            <img src="./assets/app-icon.png" alt="">
+      <div class="hero-visual" aria-hidden="true">
+        <div class="lyric-card">
+          <div class="lc-head">
+            <div class="lc-cover"></div>
+            <div class="lc-title"><strong lang="ja">夜明けの手紙</strong><span>Mio Aoyama</span></div>
           </div>
-
-          <div class="now-playing">
-            <strong>
-              <span class="lang-zh">正在播放 · 本地资料库</span>
-              <span class="lang-en">Now Playing · Local Library</span>
-            </strong>
-            <span>
-              <span class="lang-zh">你的音乐不会被上传</span>
-              <span class="lang-en">Your music is not uploaded</span>
-            </span>
-            <div class="progress"></div>
-            <div class="player-controls">
-              <span>‹</span><span>Ⅱ</span><span>›</span>
+          <div class="lc-lines">
+            <div class="lc-line">
+              <span class="orig" lang="ja">窓の外で夜が明ける</span>
+              <span class="roma">mado no soto de yoru ga akeru</span>
+              <span class="tr" lang="zh-Hans">窗外，天色渐渐亮了</span><span class="tr" lang="zh-Hant">窗外，天色漸漸亮了</span><span class="tr" lang="en">Dawn is breaking outside the window</span>
+            </div>
+            <div class="lc-line current">
+              <span class="orig" lang="ja"><span class="sweep">君の手紙をもう一度読む</span></span>
+              <span class="roma"><span class="sweep">kimi no tegami o mou ichido yomu</span></span>
+              <span class="tr" lang="zh-Hans">再读一遍你的信</span><span class="tr" lang="zh-Hant">再讀一遍你的信</span><span class="tr" lang="en">I read your letter one more time</span>
+            </div>
+            <div class="lc-line">
+              <span class="orig" lang="ja">小さな声で名前を呼んだ</span>
+              <span class="roma">chiisana koe de namae o yonda</span>
+              <span class="tr" lang="zh-Hans">我轻声唤你的名字</span><span class="tr" lang="zh-Hant">我輕聲喚你的名字</span><span class="tr" lang="en">I called your name in a quiet voice</span>
             </div>
           </div>
+          <div class="lc-progress"></div>
+          <div class="lc-time"><span>00:18</span><span>-03:42</span></div>
+          <div class="lc-controls">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M11 6.5v11L3.5 12zM20.5 6.5v11L13 12z"/></svg>
+            <span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.5 5h3.4v14H6.5zM14.1 5h3.4v14h-3.4z"/></svg></span>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 6.5v11l7.5-5.5zM3.5 6.5v11L11 12z"/></svg>
+          </div>
+        </div>
+        <div class="chips">
+          <span class="chip teal"><span lang="zh-Hans">罗马音</span><span lang="zh-Hant">羅馬拼音</span><span lang="en">Romanization</span></span>
+          <span class="chip violet"><span lang="zh-Hans">歌词翻译</span><span lang="zh-Hant">歌詞翻譯</span><span lang="en">Translation</span></span>
+          <span class="chip amber"><span lang="zh-Hans">在本机运行</span><span lang="zh-Hant">在本機執行</span><span lang="en">On device</span></span>
         </div>
       </div>
     </section>
 
-    <section class="site-shell section" aria-labelledby="download-title">
-      <div class="section-heading">
-        <h2 id="download-title">
-          <span class="lang-zh">下载通道</span>
-          <span class="lang-en">Download Channels</span>
-        </h2>
-        <p class="lang-zh block">
-          这里预留未来的安装入口。iOS 版本已在 App Store 上架，Android APK 通道已先行占位，后续可直接补上真实下载链接。
-        </p>
-        <p class="lang-en block">
-          These are reserved installation channels. The iOS version is available on the App Store,
-          and an Android APK slot is already prepared so a real download link can be added later.
-        </p>
+    <!-- 1.5 新增 -->
+    <section class="site-shell section" id="whats-new" aria-labelledby="whats-new-title">
+      <div class="section-head">
+        <div class="kicker"><span lang="zh-Hans">1.5「歌词与翻译」</span><span lang="zh-Hant">1.5「歌詞與翻譯」</span><span lang="en">SILNEST 1.5 · LYRICS &amp; TRANSLATION</span></div>
+        <h2 id="whats-new-title"><span lang="zh-Hans">这一版新增了什么</span><span lang="zh-Hant">這一版新增了什麼</span><span lang="en">What’s new in 1.5</span></h2>
+        <div class="rename-note">
+          <span lang="zh-Hans">原名“声藏 · SilNest”，从 1.5 起改名“声藏阁”，英文名仍是 SilNest。</span>
+          <span lang="zh-Hant">原名「聲藏 · SilNest」，從 1.5 起改名「聲藏閣」，英文名仍是 SilNest。</span>
+          <span lang="en">Formerly <span lang="zh-CN">声藏</span> · SilNest. From 1.5 the Chinese name is <span lang="zh-CN">声藏阁</span>; the English name stays SilNest.</span>
+        </div>
       </div>
 
+      <div class="card news-grid">
+        <div class="news-item">
+          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h9M7.5 3v2M5 5c.6 3.5 3 6.5 6.5 8M10 5c-.5 3.6-2.8 6.6-6.5 8.5"/><path d="M12.5 21l4-9 4 9M13.8 18h5.4"/></svg></span>
+          <div lang="zh-Hans"><h3>罗马音与翻译</h3><p>日语、韩语歌词下方显示罗马音，中文歌可选拼音；系统翻译把歌词翻成你选的语言。</p></div>
+          <div lang="zh-Hant"><h3>羅馬拼音與翻譯</h3><p>日文、韓文歌詞下方顯示羅馬拼音，中文歌可選拼音；系統翻譯把歌詞翻成你選的語言。</p></div>
+          <div lang="en"><h3>Romanization &amp; translation</h3><p>Romanization under Japanese and Korean lyrics, optional pinyin for Chinese, and Apple’s built-in translation.</p></div>
+        </div>
+        <div class="news-item">
+          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 12h2M7 8v8M11 4v16M15 8v8M19 11v2"/></svg></span>
+          <div lang="zh-Hans"><h3>只对齐时间</h3><p>已有歌词时保留原文，只用 AI 对齐逐字时间。</p></div>
+          <div lang="zh-Hant"><h3>只對齊時間</h3><p>已有歌詞時保留原文，只用 AI 對齊逐字時間。</p></div>
+          <div lang="en"><h3>Align timing only</h3><p>Keep the lyrics you have and let AI add word-by-word timing.</p></div>
+        </div>
+        <div class="news-item">
+          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3M7.5 7.5 12 3l4.5 4.5"/><path d="M5 12.5V19a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6.5"/></svg></span>
+          <div lang="zh-Hans"><h3>用声藏阁打开</h3><p>聊天软件、浏览器、隔空投送收到的歌和 .lrc 歌词，直接打开：歌马上播放并存进曲库。</p></div>
+          <div lang="zh-Hant"><h3>用聲藏閣開啟</h3><p>聊天軟體、瀏覽器、AirDrop 收到的歌和 .lrc 歌詞，直接開啟：歌馬上播放並存進曲庫。</p></div>
+          <div lang="en"><h3>Open with SilNest</h3><p>Songs and .lrc lyrics from chat apps, browsers or AirDrop open right in SilNest and join your library.</p></div>
+        </div>
+        <div class="news-item">
+          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l5 5v13H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span>
+          <div lang="zh-Hans"><h3>批量导入歌词</h3><p>.lrc、.txt 一次导入多个，按文件名对应歌曲；歌词编辑页写明歌词从哪里来。</p></div>
+          <div lang="zh-Hant"><h3>一次匯入多個歌詞</h3><p>.lrc、.txt 一次匯入多個，依檔名對應歌曲；歌詞編輯頁寫明歌詞從哪裡來。</p></div>
+          <div lang="en"><h3>Import lyrics in bulk</h3><p>Import several .lrc and .txt files at once, matched by file name; the editor shows where lyrics came from.</p></div>
+        </div>
+        <div class="news-item">
+          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 10v3.5l2.5 1.5M9.5 2.5h5"/></svg></span>
+          <div lang="zh-Hans"><h3>新的播放页</h3><p>播放队列、全屏歌词和睡眠定时；随机播放时“接下来”列出整个曲库的随机顺序。</p></div>
+          <div lang="zh-Hant"><h3>新的播放頁</h3><p>播放佇列、全螢幕歌詞和睡眠定時；隨機播放時「接下來」列出整個曲庫的隨機順序。</p></div>
+          <div lang="en"><h3>A new player</h3><p>Play queue, full-screen lyrics and a sleep timer; with Shuffle on, Up Next lists your whole library.</p></div>
+        </div>
+        <div class="news-item">
+          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="3"/><circle cx="9" cy="10" r="1.8"/><path d="M21 15.5l-5-4.5-8.5 8.5"/></svg></span>
+          <div lang="zh-Hans"><h3>自己的封面</h3><p>用相册里的照片做歌曲或专辑封面，原图存在“声藏阁”文件夹里。</p></div>
+          <div lang="zh-Hant"><h3>自己的封面</h3><p>用相簿裡的照片做歌曲或專輯封面，原圖存在「聲藏閣」資料夾裡。</p></div>
+          <div lang="en"><h3>Your own covers</h3><p>Use photos as song or album covers; the originals are kept in the SilNest folder.</p></div>
+        </div>
+        <div class="news-item">
+          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l3.5-5"/></svg></span>
+          <div lang="zh-Hans"><h3>AI 歌词更准</h3><p>识别模型改为第一次使用时下载，日语歌识别更准；新增“识别自测”。</p></div>
+          <div lang="zh-Hant"><h3>AI 歌詞更準</h3><p>辨識模型改為第一次使用時下載，日文歌辨識更準；新增「辨識自測」。</p></div>
+          <div lang="en"><h3>Better AI lyrics</h3><p>The model now downloads on first use, with better accuracy for Japanese songs, plus a Recognition Self-Test.</p></div>
+        </div>
+        <div class="news-item">
+          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 2.9 2.8 15.1 0 18M12 3c-2.8 2.9-2.8 15.1 0 18"/></svg></span>
+          <div lang="zh-Hans"><h3>繁体中文和英文界面</h3><p>界面可选简体中文、繁體中文或 English，其他语言的手机显示英文。</p></div>
+          <div lang="zh-Hant"><h3>繁體中文和英文介面</h3><p>介面可選简体中文、繁體中文或 English，其他語言的手機顯示英文。</p></div>
+          <div lang="en"><h3>English &amp; Traditional Chinese</h3><p>Choose English, 简体中文 or 繁體中文; phones in other languages show English.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 截图展示：左边选项，右边一台手机跟着切换 -->
+    <section class="site-shell section" id="showcase" aria-labelledby="showcase-title">
+      <div class="section-head">
+        <div class="kicker"><span lang="zh-Hans">截图</span><span lang="zh-Hant">截圖</span><span lang="en">SCREENSHOTS</span></div>
+        <h2 id="showcase-title"><span lang="zh-Hans">看看声藏阁</span><span lang="zh-Hant">看看聲藏閣</span><span lang="en">A closer look</span></h2>
+      </div>
+
+      <div class="stage-wrap" data-stage>
+        <div class="stage-tabs" role="tablist" aria-orientation="vertical" aria-labelledby="showcase-title">
+          <button class="stage-tab" type="button" role="tab" id="tab-player" aria-controls="panel-player" aria-selected="true">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h11M4 11h11M4 16h7"/><path d="M19 7v10.5"/><circle cx="16.6" cy="17.6" r="2.4"/></svg></span>
+            <strong><span lang="zh-Hans">完全离线，打开就听</span><span lang="zh-Hant">完全離線，打開就聽</span><span lang="en">Fully offline, ready to play</span></strong>
+            <small><span lang="zh-Hans">不用网络、不用账号；播放队列和睡眠定时</span><span lang="zh-Hant">不需網路、不需帳號；播放佇列和睡眠定時</span><span lang="en">No network, no account; play queue and sleep timer</span></small>
+          </button>
+          <button class="stage-tab" type="button" role="tab" id="tab-lyrics" aria-controls="panel-lyrics" aria-selected="false" tabindex="-1">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h11M4 17h7"/></svg></span>
+            <strong><span lang="zh-Hans">逐字歌词</span><span lang="zh-Hant">逐字歌詞</span><span lang="en">Lyrics, word by word</span></strong>
+            <small><span lang="zh-Hans">唱到哪个字，就亮到哪个字</span><span lang="zh-Hant">唱到哪個字，就亮到哪個字</span><span lang="en">Highlights follow the vocals</span></small>
+          </button>
+          <button class="stage-tab" type="button" role="tab" id="tab-romaji" aria-controls="panel-romaji" aria-selected="false" tabindex="-1">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h9M7.5 3v2M5 5c.6 3.5 3 6.5 6.5 8M10 5c-.5 3.6-2.8 6.6-6.5 8.5"/><path d="M12.5 21l4-9 4 9M13.8 18h5.4"/></svg></span>
+            <strong><span lang="zh-Hans">罗马音和翻译</span><span lang="zh-Hant">羅馬拼音和翻譯</span><span lang="en">Romanization &amp; translation</span></strong>
+            <small><span lang="zh-Hans">日语 · 韩语 · 拼音 · 系统翻译</span><span lang="zh-Hant">日文 · 韓文 · 拼音 · 系統翻譯</span><span lang="en">Japanese · Korean · Pinyin · Apple Translation</span></small>
+          </button>
+          <button class="stage-tab" type="button" role="tab" id="tab-ailyrics" aria-controls="panel-ailyrics" aria-selected="false" tabindex="-1">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 12h2M7 8v8M11 4v16M15 8v8M19 11v2"/></svg></span>
+            <strong><span lang="zh-Hans">在本机用 AI 识别歌词</span><span lang="zh-Hant">在本機用 AI 辨識歌詞</span><span lang="en">AI lyrics, on your device</span></strong>
+            <small><span lang="zh-Hans">识别歌声，或保留原歌词只对齐时间</span><span lang="zh-Hant">辨識歌聲，或保留原歌詞只對齊時間</span><span lang="en">Transcribe vocals, or align your own lyrics</span></small>
+          </button>
+          <button class="stage-tab" type="button" role="tab" id="tab-library" aria-controls="panel-library" aria-selected="false" tabindex="-1">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 20 20"/></svg></span>
+            <strong><span lang="zh-Hans">大曲库，也好找</span><span lang="zh-Hant">大曲庫，也好找</span><span lang="en">Easy to browse</span></strong>
+            <small><span lang="zh-Hans">搜索 · 字母索引 · 用声藏阁打开</span><span lang="zh-Hant">搜尋 · 字母索引 · 用聲藏閣開啟</span><span lang="en">Search · A–Z index · Open with SilNest</span></small>
+          </button>
+          <button class="stage-tab" type="button" role="tab" id="tab-cover" aria-controls="panel-cover" aria-selected="false" tabindex="-1">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="15" rx="3"/><circle cx="9" cy="10" r="1.8"/><path d="M21 15.5l-5-4.5-8.5 8.5"/></svg></span>
+            <strong><span lang="zh-Hans">封面，自己定</span><span lang="zh-Hant">封面，自己決定</span><span lang="en">Covers your way</span></strong>
+            <small><span lang="zh-Hans">用相册照片做歌曲或专辑封面</span><span lang="zh-Hant">用相簿照片做歌曲或專輯封面</span><span lang="en">Song and album covers from your photos</span></small>
+          </button>
+        </div>
+        <div class="stage-view">
+          <div class="device" id="panel-player" role="tabpanel" aria-labelledby="tab-player" data-stage-panel>
+            <img lang="zh-Hans" src="./assets/screens/app/zh-Hans/player.jpg" alt="声藏阁的播放页" width="640" height="1391" loading="lazy"><img lang="zh-Hant" src="./assets/screens/app/zh-Hant/player.jpg" alt="聲藏閣的播放頁" width="640" height="1391" loading="lazy"><img lang="en" src="./assets/screens/app/en/player.jpg" alt="The SilNest player" width="640" height="1391" loading="lazy">
+          </div>
+          <div class="device" id="panel-lyrics" role="tabpanel" aria-labelledby="tab-lyrics" data-stage-panel>
+            <img lang="zh-Hans" src="./assets/screens/app/zh-Hans/lyrics.jpg" alt="逐字高亮的歌词" width="640" height="1391" loading="lazy"><img lang="zh-Hant" src="./assets/screens/app/zh-Hant/lyrics.jpg" alt="逐字亮起的歌詞" width="640" height="1391" loading="lazy"><img lang="en" src="./assets/screens/app/en/lyrics.jpg" alt="Lyrics highlighted word by word" width="640" height="1391" loading="lazy">
+          </div>
+          <div class="device" id="panel-romaji" role="tabpanel" aria-labelledby="tab-romaji" data-stage-panel>
+            <img lang="zh-Hans" src="./assets/screens/app/zh-Hans/romaji.jpg" alt="日语歌词下方的罗马音和翻译" width="640" height="1391" loading="lazy"><img lang="zh-Hant" src="./assets/screens/app/zh-Hant/romaji.jpg" alt="日文歌詞下方的羅馬拼音和翻譯" width="640" height="1391" loading="lazy"><img lang="en" src="./assets/screens/app/en/romaji.jpg" alt="Romanization and translation under Japanese lyrics" width="640" height="1391" loading="lazy">
+          </div>
+          <div class="device" id="panel-ailyrics" role="tabpanel" aria-labelledby="tab-ailyrics" data-stage-panel>
+            <img lang="zh-Hans" src="./assets/screens/app/zh-Hans/ailyrics.jpg" alt="在本机用 AI 识别歌词" width="640" height="1391" loading="lazy"><img lang="zh-Hant" src="./assets/screens/app/zh-Hant/ailyrics.jpg" alt="在本機用 AI 辨識歌詞" width="640" height="1391" loading="lazy"><img lang="en" src="./assets/screens/app/en/ailyrics.jpg" alt="Recognizing lyrics with on-device AI" width="640" height="1391" loading="lazy">
+          </div>
+          <div class="device" id="panel-library" role="tabpanel" aria-labelledby="tab-library" data-stage-panel>
+            <img lang="zh-Hans" src="./assets/screens/app/zh-Hans/library.jpg" alt="曲库页：搜索和字母索引" width="640" height="1391" loading="lazy"><img lang="zh-Hant" src="./assets/screens/app/zh-Hant/library.jpg" alt="曲庫頁：搜尋和字母索引" width="640" height="1391" loading="lazy"><img lang="en" src="./assets/screens/app/en/library.jpg" alt="The library with search and an A–Z index" width="640" height="1391" loading="lazy">
+          </div>
+          <div class="device" id="panel-cover" role="tabpanel" aria-labelledby="tab-cover" data-stage-panel>
+            <img lang="zh-Hans" src="./assets/screens/app/zh-Hans/cover.jpg" alt="用相册照片做封面" width="640" height="1391" loading="lazy"><img lang="zh-Hant" src="./assets/screens/app/zh-Hant/cover.jpg" alt="用相簿照片做封面" width="640" height="1391" loading="lazy"><img lang="en" src="./assets/screens/app/en/cover.jpg" alt="Choosing a photo as the cover" width="640" height="1391" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 隐私 -->
+    <section class="site-shell section" id="privacy" aria-labelledby="privacy-title">
+      <div class="privacy-panel">
+        <div>
+          <div class="kicker"><span lang="zh-Hans">隐私</span><span lang="zh-Hant">隱私</span><span lang="en">PRIVACY</span></div>
+          <h2 id="privacy-title"><span lang="zh-Hans">不用注册，也不上传</span><span lang="zh-Hant">不用註冊，也不上傳</span><span lang="en">No account. No uploads.</span></h2>
+          <p lang="zh-Hans">声藏阁没有账户系统，不上传你导入的音乐、歌词、封面或识别结果，不用广告、分析 SDK 和广告标识符，也不做跨应用追踪。联网只用于这三件事：</p>
+          <p lang="zh-Hant">聲藏閣沒有帳號系統，不上傳你匯入的音樂、歌詞、封面或辨識結果，不用廣告、分析 SDK 和廣告識別碼，也不做跨 App 追蹤。連網只用於這三件事：</p>
+          <p lang="en">SilNest has no accounts and never uploads the music, lyrics, covers or recognition results you add. No ads, no analytics SDKs, no advertising identifiers, no cross-app tracking. It goes online for only three things:</p>
+          <div class="actions">
+            <a class="button" href="./privacy/"><span lang="zh-Hans">阅读隐私政策</span><span lang="zh-Hant">閱讀隱私權政策</span><span lang="en">Read the Privacy Policy</span></a>
+          </div>
+        </div>
+        <ul class="net-list">
+          <li>
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5"/><path d="M5 20h14"/></svg></span>
+            <div lang="zh-Hans"><strong>下载识别模型</strong><span>第一次用 AI 歌词时，从 Hugging Face、魔搭社区或镜像下载在本机运行的模型。</span></div>
+            <div lang="zh-Hant"><strong>下載辨識模型</strong><span>第一次使用 AI 歌詞時，從 Hugging Face、魔搭社區或鏡像站下載在本機執行的模型。</span></div>
+            <div lang="en"><strong>Downloading the recognition model</strong><span>The first time you use AI lyrics, the on-device model downloads from Hugging Face, ModelScope or a mirror.</span></div>
+          </li>
+          <li>
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l5 5v13H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span>
+            <div lang="zh-Hans"><strong>读取一份公开的配置文件</strong><span>只有中国大陆 App Store 版本：读取本地区功能说明和下载地址，请求里只有 App 版本号。</span></div>
+            <div lang="zh-Hant"><strong>讀取一份公開的設定檔</strong><span>只有中國大陸 App Store 版本：讀取該地區的功能說明和下載網址，請求裡只有 App 版本號。</span></div>
+            <div lang="en"><strong>Reading a public configuration file</strong><span>China mainland App Store version only: regional notices and download addresses; requests carry only the app version.</span></div>
+          </li>
+          <li>
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h9M7.5 3v2M5 5c.6 3.5 3 6.5 6.5 8M10 5c-.5 3.6-2.8 6.6-6.5 8.5"/><path d="M12.5 21l4-9 4 9M13.8 18h5.4"/></svg></span>
+            <div lang="zh-Hans"><strong>你主动使用的系统功能</strong><span>例如第一次用系统翻译时，iOS 下载语言包，由 Apple 提供。</span></div>
+            <div lang="zh-Hant"><strong>你主動使用的系統功能</strong><span>例如第一次使用系統翻譯時，iOS 下載語言包，由 Apple 提供。</span></div>
+            <div lang="en"><strong>System features you choose to use</strong><span>For example, iOS downloading a language for Apple’s translation, provided by Apple.</span></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 下载 -->
+    <section class="site-shell section" id="download" aria-labelledby="download-title">
+      <div class="section-head">
+        <div class="kicker"><span lang="zh-Hans">下载</span><span lang="zh-Hant">下載</span><span lang="en">DOWNLOAD</span></div>
+        <h2 id="download-title"><span lang="zh-Hans">免费下载，打开就能听</span><span lang="zh-Hant">免費下載，打開就能聽</span><span lang="en">Free to download, ready to play</span></h2>
+      </div>
       <div class="download-grid">
-        <article class="download-card">
-          <h3>
-            <span class="lang-zh">iOS · App Store</span>
-            <span class="lang-en">iOS · App Store</span>
-          </h3>
-          <p class="lang-zh block">声藏 · SilNest 已在 App Store 上架，免费下载。</p>
-          <p class="lang-en block">SilNest is now available on the App Store, free to download.</p>
-          <span class="download-status">
-            <span class="lang-zh">已上架</span>
-            <span class="lang-en">Available Now</span>
-          </span>
-          <div class="hero-actions">
-            <a class="appstore-badge" href="https://apps.apple.com/app/id6796483224" rel="noopener" target="_blank">
-              <span class="lang-zh"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/zh-cn?size=250x83" alt="在 App Store 下载" height="48"></span>
-              <span class="lang-en"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" height="48"></span>
+        <article class="card download-card">
+          <h3>iPhone · iPad · App Store</h3>
+          <p lang="zh-Hans">免费，不用注册。支持 iOS 15.0 及更高版本。</p>
+          <p lang="zh-Hant">免費，不用註冊。支援 iOS 15.0 及更新版本。</p>
+          <p lang="en">Free, no account needed. Requires iOS 15.0 or later.</p>
+          <span class="status ok"><span lang="zh-Hans">已上架</span><span lang="zh-Hant">已上架</span><span lang="en">Available now</span></span>
+          <div class="actions">
+            <a class="appstore-badge" href="https://apps.apple.com/app/id6796483224" target="_blank" rel="noopener">
+              <img lang="zh-Hans" src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/zh-cn?size=250x83" alt="在 App Store 下载" width="144" height="48" loading="lazy">
+              <img lang="zh-Hant" src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/zh-tw?size=250x83" alt="在 App Store 下載" width="144" height="48" loading="lazy">
+              <img lang="en" src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" width="144" height="48" loading="lazy">
             </a>
           </div>
         </article>
 
-        <article class="download-card" id="androidDownloadCard">
-          <h3>
-            <span class="lang-zh">Android · APK 下载</span>
-            <span class="lang-en">Android · APK Download</span>
-          </h3>
-          <p class="lang-zh block" id="androidReleaseDescriptionZh">
-            Android APK 下载通道已预留。当前尚未发布公开安装包。
-          </p>
-          <p class="lang-en block" id="androidReleaseDescriptionEn">
-            The Android APK channel is reserved. A public install package has not been released yet.
-          </p>
-          <span class="download-status" id="androidReleaseStatus">
-            <span class="lang-zh">预留中</span>
-            <span class="lang-en">Reserved</span>
+        <article class="card download-card" id="androidDownloadCard">
+          <h3>Android</h3>
+          <p data-android-state="pending"><span lang="zh-Hans">安卓版正在准备中，发布后会在这里提供。</span><span lang="zh-Hant">Android 版正在準備中，推出後會在這裡提供。</span><span lang="en">The Android version is on its way and will be available here.</span></p>
+          <p data-android-state="available" hidden><span lang="zh-Hans">安卓安装包已经可以下载。安装前请确认版本和来源。</span><span lang="zh-Hant">Android 安裝檔已經可以下載。安裝前請確認版本和來源。</span><span lang="en">The Android package is available. Check the version and source before installing.</span></p>
+          <span class="status" id="androidReleaseStatus">
+            <span data-android-state="pending"><span lang="zh-Hans">准备中</span><span lang="zh-Hant">準備中</span><span lang="en">Coming soon</span></span>
+            <span data-android-state="available" hidden><span lang="zh-Hans">已开放</span><span lang="zh-Hant">已開放</span><span lang="en">Available</span></span>
           </span>
           <p id="androidReleaseMeta" hidden></p>
-          <div class="hero-actions">
-            <span class="button disabled" id="androidDownloadPlaceholder" aria-disabled="true">
-              <span class="lang-zh">Android APK（后续开放）</span>
-              <span class="lang-en">Android APK (Coming Later)</span>
-            </span>
-            <a class="button primary" id="androidDownloadButton" href="#" rel="noopener" hidden>
-              <span class="lang-zh">下载 Android APK</span>
-              <span class="lang-en">Download Android APK</span>
-            </a>
+          <div class="actions">
+            <span class="button disabled" id="androidDownloadPlaceholder" aria-disabled="true"><span lang="zh-Hans">安卓版（准备中）</span><span lang="zh-Hant">Android 版（準備中）</span><span lang="en">Android (coming soon)</span></span>
+            <a class="button primary" id="androidDownloadButton" href="#" rel="noopener" hidden><span lang="zh-Hans">下载安卓安装包</span><span lang="zh-Hant">下載 Android 安裝檔</span><span lang="en">Download for Android</span></a>
           </div>
         </article>
       </div>
     </section>
 
-    <section class="site-shell section" aria-labelledby="features-title">
-      <div class="section-heading">
-        <h2 id="features-title">
-          <span class="lang-zh">围绕本地音乐建立的完整体验</span>
-          <span class="lang-en">A complete experience built around local music</span>
-        </h2>
-        <p class="lang-zh block">
-          功能可能随版本和设备能力有所不同；所有核心音乐内容均以本地处理为设计原则。
-        </p>
-        <p class="lang-en block">
-          Feature availability may vary by version and device. Core music content is designed to remain local.
-        </p>
+    <!-- 系统要求与帮助 -->
+    <section class="site-shell section" id="help" aria-labelledby="help-title">
+      <div class="section-head">
+        <div class="kicker"><span lang="zh-Hans">支持</span><span lang="zh-Hant">支援</span><span lang="en">SUPPORT</span></div>
+        <h2 id="help-title"><span lang="zh-Hans">系统要求与帮助</span><span lang="zh-Hant">系統需求與協助</span><span lang="en">Requirements &amp; help</span></h2>
       </div>
-
-      <div class="feature-grid">
-        <article class="feature-card">
-          <div class="feature-icon">↥</div>
-          <h3><span class="lang-zh">主动导入</span><span class="lang-en">User-directed import</span></h3>
-          <p class="lang-zh block">通过系统文件选择界面导入你明确选择的音频文件。</p>
-          <p class="lang-en block">Import audio files you explicitly choose through the system file picker.</p>
+      <div class="help-grid">
+        <article class="card help-card">
+          <div lang="zh-Hans"><h3>系统要求</h3><ul><li>iOS 15.0 及更高版本的 iPhone、iPad</li><li>播放、曲库、AI 歌词、罗马音和拼音在所有支持的系统上都一样</li><li>歌词翻译需要 iOS 18 或更高版本</li><li>AI 歌词按设备内存推荐档位：初级 3 GB、中级 4 GB、顶级 6 GB 及以上</li></ul></div>
+          <div lang="zh-Hant"><h3>系統需求</h3><ul><li>iOS 15.0 及更新版本的 iPhone、iPad</li><li>播放、曲庫、AI 歌詞、羅馬拼音和拼音在所有支援的系統上都一樣</li><li>歌詞翻譯需要 iOS 18 或更新版本</li><li>AI 歌詞依裝置記憶體建議檔位：初級 3 GB、中級 4 GB、頂級 6 GB 以上</li></ul></div>
+          <div lang="en"><h3>Requirements</h3><ul><li>iPhone and iPad with iOS 15.0 or later</li><li>Playback, library, AI lyrics, romanization and pinyin work the same on every supported iOS</li><li>Lyric translation needs iOS 18 or later</li><li>Recommended memory for AI lyrics: Basic 3 GB, Standard 4 GB, Top 6 GB or more</li></ul></div>
+          <div class="actions">
+            <a class="button" href="./support/#ios-versions"><span lang="zh-Hans">不同系统版本的差异</span><span lang="zh-Hant">不同系統版本的差異</span><span lang="en">Differences between iOS versions</span></a>
+          </div>
         </article>
-
-        <article class="feature-card">
-          <div class="feature-icon">♫</div>
-          <h3><span class="lang-zh">本地资料库</span><span class="lang-en">Local library</span></h3>
-          <p class="lang-zh block">在设备上整理歌曲、歌手、专辑、封面与歌词信息。</p>
-          <p class="lang-en block">Organize songs, artists, albums, artwork, and lyrics on your device.</p>
+        <article class="card help-card">
+          <div lang="zh-Hans"><h3>需要帮助？</h3><p>常见问题、问题报告和功能建议都在技术支持页。也可以直接发邮件给开发者。</p></div>
+          <div lang="zh-Hant"><h3>需要協助？</h3><p>常見問題、問題回報和功能建議都在技術支援頁。也可以直接寫信給開發者。</p></div>
+          <div lang="en"><h3>Need help?</h3><p>FAQs, bug reports and feature requests are on the Support page. You can also email the developer directly.</p></div>
+          <div class="actions">
+            <a class="button primary" href="./support/"><span lang="zh-Hans">打开技术支持</span><span lang="zh-Hant">開啟技術支援</span><span lang="en">Open Support</span></a>
+            <a class="button" href="mailto:canyuanye@gmail.com?subject=%5BSilNest%20Support%5D"><span lang="zh-Hans">发送邮件</span><span lang="zh-Hant">寄送電子郵件</span><span lang="en">Email</span></a>
+          </div>
         </article>
-
-        <article class="feature-card">
-          <div class="feature-icon">⌁</div>
-          <h3><span class="lang-zh">后台播放</span><span class="lang-en">Background playback</span></h3>
-          <p class="lang-zh block">通过 iOS 系统媒体能力在锁屏和控制中心继续播放与控制。</p>
-          <p class="lang-en block">Continue and control playback through iOS Lock Screen and Control Center media features.</p>
-        </article>
-
-        <article class="feature-card">
-          <div class="feature-icon">文</div>
-          <h3><span class="lang-zh">设备端转写</span><span class="lang-en">On-device transcription</span></h3>
-          <p class="lang-zh block">使用 SwiftWhisper 与 whisper.cpp 在设备本地处理导入音频。</p>
-          <p class="lang-en block">Process imported audio locally with SwiftWhisper and whisper.cpp.</p>
-        </article>
-
-        <article class="feature-card">
-          <div class="feature-icon">◫</div>
-          <h3><span class="lang-zh">小组件与系统控制</span><span class="lang-en">Widgets and system controls</span></h3>
-          <p class="lang-zh block">从兼容的小组件和系统播放界面快速查看或控制音乐。</p>
-          <p class="lang-en block">Quickly view or control music from compatible widgets and system playback surfaces.</p>
-        </article>
-
-        <article class="feature-card">
-          <div class="feature-icon">◎</div>
-          <h3><span class="lang-zh">离线与私密</span><span class="lang-en">Offline and private</span></h3>
-          <p class="lang-zh block">无账户、无广告、无分析 SDK、无跨应用追踪。</p>
-          <p class="lang-en block">No account, ads, analytics SDKs, or cross-app tracking.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="site-shell section">
-      <div class="privacy-banner">
-        <div>
-          <h2>
-            <span class="lang-zh">音乐属于你，处理也留在你的设备上。</span>
-            <span class="lang-en">Your music is yours—and processing stays on your device.</span>
-          </h2>
-          <p class="lang-zh block">
-            声藏不使用自有服务器，不上传导入的音乐或本地转写内容，也不使用广告标识符或跨应用追踪。
-          </p>
-          <p class="lang-en block">
-            SilNest does not use developer-operated servers, upload imported music or local transcription content,
-            use advertising identifiers, or perform cross-app tracking.
-          </p>
-        </div>
-        <div class="privacy-symbol" aria-hidden="true">⌾</div>
-      </div>
-    </section>
-
-    <section class="site-shell section" aria-labelledby="help-title">
-      <div class="section-heading">
-        <h2 id="help-title">
-          <span class="lang-zh">需要帮助或有新的想法？</span>
-          <span class="lang-en">Need help or have an idea?</span>
-        </h2>
-        <p class="lang-zh block">技术支持页面提供常见问题、问题报告和功能建议入口。</p>
-        <p class="lang-en block">The support page includes common troubleshooting, bug reporting, and feature request options.</p>
-      </div>
-
-      <div class="hero-actions">
-        <a class="button primary" href="./support/">
-          <span class="lang-zh">打开技术支持</span>
-          <span class="lang-en">Open Support</span>
-        </a>
-        <a class="button ghost" href="mailto:canyuanye@gmail.com?subject=%5BSilNest%20Support%5D">
-          <span class="lang-zh">发送支持邮件</span>
-          <span class="lang-en">Email Support</span>
-        </a>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-  <div class="site-shell footer-inner">
-    <p>
-      © 2026 Canyuan Ye · 声藏 · SilNest<br>
-      <span class="lang-zh">面向 iOS 17.0 及更高版本。</span>
-      <span class="lang-en">Designed for iOS 17.0 and later.</span>
-    </p>
+    <div class="site-shell footer-inner">
+      <div>
+        <p>© 2026 Canyuan Ye · <span lang="zh-Hans">声藏阁 SilNest</span><span lang="zh-Hant">聲藏閣 SilNest</span><span lang="en">SilNest</span><br>
+          <span lang="zh-Hans">支持 iOS 15.0 及更高版本。</span><span lang="zh-Hant">支援 iOS 15.0 及更新版本。</span><span lang="en">Requires iOS 15.0 or later.</span></p>
+        <p class="icp"><span lang="zh-Hans">声藏阁 App 备案号：</span><span lang="zh-Hant">聲藏閣 App 備案號：</span><span lang="en">App ICP filing (China mainland): </span><a lang="zh-CN" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">闽ICP备2026051545号-1A</a></p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="./"><span lang="zh-Hans">应用介绍</span><span lang="zh-Hant">應用介紹</span><span lang="en">App</span></a>
+        <a href="./privacy/"><span lang="zh-Hans">隐私政策</span><span lang="zh-Hant">隱私權政策</span><span lang="en">Privacy Policy</span></a>
+        <a href="./support/"><span lang="zh-Hans">技术支持</span><span lang="zh-Hant">技術支援</span><span lang="en">Support</span></a>
+        <a href="https://yecanyuan.com/"><span lang="zh-Hans">作品集</span><span lang="zh-Hant">作品集</span><span lang="en">Portfolio</span></a>
+        <a href="mailto:canyuanye@gmail.com">canyuanye@gmail.com</a>
+      </nav>
+    </div>
+  </footer>
 
-    <a href="https://yecanyuan.com/">
-      <span class="lang-zh">返回作品集</span>
-      <span class="lang-en">Portfolio Home</span>
-    </a>
-
-    <nav class="footer-links" aria-label="Footer navigation">
-      <a href="./">
-        <span class="lang-zh">应用介绍</span>
-        <span class="lang-en">App</span>
-      </a>
-      <a href="./privacy/">
-        <span class="lang-zh">隐私政策</span>
-        <span class="lang-en">Privacy Policy</span>
-      </a>
-      <a href="./support/">
-        <span class="lang-zh">技术支持</span>
-        <span class="lang-en">Support</span>
-      </a>
-      <a href="mailto:canyuanye@gmail.com">canyuanye@gmail.com</a>
-    </nav>
-  </div>
-</footer>
-  <script src="./app-pages.js"></script>
 </body>
 </html>
